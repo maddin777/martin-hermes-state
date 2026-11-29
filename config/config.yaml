@@ -276,6 +276,8 @@ display:
     slug: ''
   tool_progress: all
   message_reactions: true
+  in_app_tips: false
+  in_app_tours: false
 dashboard:
   theme: ember
   show_token_analytics: false

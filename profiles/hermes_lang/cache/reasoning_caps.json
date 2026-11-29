@@ -1,6 +1,6 @@
 {
 "https://openrouter.ai/api/v1/models":{
-"ts":1795830196.220288,
+"ts":1795916613.611112,
 "caps":{
 "inclusionai/lingsante-3.1-air-vl":{
 "supports_reasoning":true,

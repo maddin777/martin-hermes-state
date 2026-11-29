@@ -1,12 +1,172 @@
 {
+"inclusionai/lingsante-3.1-air-vl":{
+"context_length":131072,
+"max_completion_tokens":32768,
+"name":"inclusionAI: LingSante 3.1 Air VL",
+"pricing":{
+"prompt":"0.00000006",
+"completion":"0.00000018",
+"input_cache_read":"0.000000012"
+}
+},
+"lingsante-3.1-air-vl":{
+"context_length":131072,
+"max_completion_tokens":32768,
+"name":"inclusionAI: LingSante 3.1 Air VL",
+"pricing":{
+"prompt":"0.00000006",
+"completion":"0.00000018",
+"input_cache_read":"0.000000012"
+}
+},
+"inclusionai/lingsante-3.1-air-vl-20261126":{
+"context_length":131072,
+"max_completion_tokens":32768,
+"name":"inclusionAI: LingSante 3.1 Air VL",
+"pricing":{
+"prompt":"0.00000006",
+"completion":"0.00000018",
+"input_cache_read":"0.000000012"
+}
+},
+"lingsante-3.1-air-vl-20261126":{
+"context_length":131072,
+"max_completion_tokens":32768,
+"name":"inclusionAI: LingSante 3.1 Air VL",
+"pricing":{
+"prompt":"0.00000006",
+"completion":"0.00000018",
+"input_cache_read":"0.000000012"
+}
+},
+"upstage/solar-mini-4-5":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Mini 4.5 (Preview)",
+"pricing":{
+"prompt":"0.00000001",
+"completion":"0.00000004",
+"input_cache_read":"0.000000001"
+}
+},
+"solar-mini-4-5":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Mini 4.5 (Preview)",
+"pricing":{
+"prompt":"0.00000001",
+"completion":"0.00000004",
+"input_cache_read":"0.000000001"
+}
+},
+"upstage/solar-mini-4-5-20261125":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Mini 4.5 (Preview)",
+"pricing":{
+"prompt":"0.00000001",
+"completion":"0.00000004",
+"input_cache_read":"0.000000001"
+}
+},
+"solar-mini-4-5-20261125":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Mini 4.5 (Preview)",
+"pricing":{
+"prompt":"0.00000001",
+"completion":"0.00000004",
+"input_cache_read":"0.000000001"
+}
+},
+"upstage/solar-pro-4-contributor":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Pro 4 Contributor",
+"pricing":{
+"prompt":"0.00000009",
+"completion":"0.00000036",
+"input_cache_read":"0.000000018"
+}
+},
+"solar-pro-4-contributor":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Pro 4 Contributor",
+"pricing":{
+"prompt":"0.00000009",
+"completion":"0.00000036",
+"input_cache_read":"0.000000018"
+}
+},
+"upstage/solar-pro-4-contributor-20261125":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Pro 4 Contributor",
+"pricing":{
+"prompt":"0.00000009",
+"completion":"0.00000036",
+"input_cache_read":"0.000000018"
+}
+},
+"solar-pro-4-contributor-20261125":{
+"context_length":524288,
+"max_completion_tokens":131072,
+"name":"Upstage: Solar Pro 4 Contributor",
+"pricing":{
+"prompt":"0.00000009",
+"completion":"0.00000036",
+"input_cache_read":"0.000000018"
+}
+},
+"xiaomi/mimo-v2.6-flash-mopd":{
+"context_length":1048576,
+"max_completion_tokens":32768,
+"name":"Xiaomi: MiMo-V2.6-Flash-MOPD",
+"pricing":{
+"prompt":"0.0000005",
+"completion":"0.000001",
+"input_cache_read":"0.00000005"
+}
+},
+"mimo-v2.6-flash-mopd":{
+"context_length":1048576,
+"max_completion_tokens":32768,
+"name":"Xiaomi: MiMo-V2.6-Flash-MOPD",
+"pricing":{
+"prompt":"0.0000005",
+"completion":"0.000001",
+"input_cache_read":"0.00000005"
+}
+},
+"xiaomi/mimo-v2.6-flash-mopd-20260927":{
+"context_length":1048576,
+"max_completion_tokens":32768,
+"name":"Xiaomi: MiMo-V2.6-Flash-MOPD",
+"pricing":{
+"prompt":"0.0000005",
+"completion":"0.000001",
+"input_cache_read":"0.00000005"
+}
+},
+"mimo-v2.6-flash-mopd-20260927":{
+"context_length":1048576,
+"max_completion_tokens":32768,
+"name":"Xiaomi: MiMo-V2.6-Flash-MOPD",
+"pricing":{
+"prompt":"0.0000005",
+"completion":"0.000001",
+"input_cache_read":"0.00000005"
+}
+},
 "thinkingmachines/inkling-2-mini":{
 "context_length":1048576,
 "max_completion_tokens":65536,
 "name":"Thinking Machines: Inkling 2 Mini",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.0000003",
-"input_cache_read":"0.000000015"
+"prompt":"0.00000006",
+"completion":"0.00000024",
+"input_cache_read":"0.000000012"
 }
 },
 "inkling-2-mini":{
@@ -14,9 +174,9 @@
 "max_completion_tokens":65536,
 "name":"Thinking Machines: Inkling 2 Mini",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.0000003",
-"input_cache_read":"0.000000015"
+"prompt":"0.00000006",
+"completion":"0.00000024",
+"input_cache_read":"0.000000012"
 }
 },
 "thinkingmachines/inkling-2-mini-20261120":{
@@ -24,9 +184,9 @@
 "max_completion_tokens":65536,
 "name":"Thinking Machines: Inkling 2 Mini",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.0000003",
-"input_cache_read":"0.000000015"
+"prompt":"0.00000006",
+"completion":"0.00000024",
+"input_cache_read":"0.000000012"
 }
 },
 "inkling-2-mini-20261120":{
@@ -34,9 +194,9 @@
 "max_completion_tokens":65536,
 "name":"Thinking Machines: Inkling 2 Mini",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.0000003",
-"input_cache_read":"0.000000015"
+"prompt":"0.00000006",
+"completion":"0.00000024",
+"input_cache_read":"0.000000012"
 }
 },
 "radixark/daisyrose-27b":{
@@ -781,40 +941,44 @@
 "input_cache_write":"0.00000178125"
 }
 },
-"inclusionai/ling-3.2-flash:free":{
+"inclusionai/ling-3.2-flash":{
 "context_length":1048576,
 "max_completion_tokens":262144,
-"name":"inclusionAI: Ling 3.2 Flash (free)",
+"name":"inclusionAI: Ling 3.2 Flash",
 "pricing":{
-"prompt":"0",
-"completion":"0"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
-"ling-3.2-flash:free":{
+"ling-3.2-flash":{
 "context_length":1048576,
 "max_completion_tokens":262144,
-"name":"inclusionAI: Ling 3.2 Flash (free)",
+"name":"inclusionAI: Ling 3.2 Flash",
 "pricing":{
-"prompt":"0",
-"completion":"0"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "inclusionai/ling-3.2-flash-20261113":{
 "context_length":1048576,
 "max_completion_tokens":262144,
-"name":"inclusionAI: Ling 3.2 Flash (free)",
+"name":"inclusionAI: Ling 3.2 Flash",
 "pricing":{
-"prompt":"0",
-"completion":"0"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "ling-3.2-flash-20261113":{
 "context_length":1048576,
 "max_completion_tokens":262144,
-"name":"inclusionAI: Ling 3.2 Flash (free)",
+"name":"inclusionAI: Ling 3.2 Flash",
 "pricing":{
-"prompt":"0",
-"completion":"0"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "google/gemini-4-hydrogen":{
@@ -1130,8 +1294,8 @@
 "max_completion_tokens":943718,
 "name":"Thinking Machines: Inkling 2 Small",
 "pricing":{
-"prompt":"0.0000003",
-"completion":"0.000001",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
@@ -1140,8 +1304,8 @@
 "max_completion_tokens":943718,
 "name":"Thinking Machines: Inkling 2 Small",
 "pricing":{
-"prompt":"0.0000003",
-"completion":"0.000001",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
@@ -1150,8 +1314,8 @@
 "max_completion_tokens":943718,
 "name":"Thinking Machines: Inkling 2 Small",
 "pricing":{
-"prompt":"0.0000003",
-"completion":"0.000001",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
@@ -1160,8 +1324,8 @@
 "max_completion_tokens":943718,
 "name":"Thinking Machines: Inkling 2 Small",
 "pricing":{
-"prompt":"0.0000003",
-"completion":"0.000001",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
@@ -1590,7 +1754,7 @@
 },
 "particle-ai/particle-1":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Particle AI: Particle-1",
 "pricing":{
 "prompt":"0.00000007",
@@ -1600,7 +1764,7 @@
 },
 "particle-1":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Particle AI: Particle-1",
 "pricing":{
 "prompt":"0.00000007",
@@ -1610,7 +1774,7 @@
 },
 "particle-ai/particle-1-20261027":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Particle AI: Particle-1 (free)",
 "pricing":{
 "prompt":"0",
@@ -1619,7 +1783,7 @@
 },
 "particle-1-20261027":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Particle AI: Particle-1",
 "pricing":{
 "prompt":"0.00000007",
@@ -1629,7 +1793,7 @@
 },
 "particle-ai/particle-1:free":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Particle AI: Particle-1 (free)",
 "pricing":{
 "prompt":"0",
@@ -1638,7 +1802,7 @@
 },
 "particle-1:free":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Particle AI: Particle-1 (free)",
 "pricing":{
 "prompt":"0",
@@ -2442,42 +2606,42 @@
 },
 "reflection/beam-1.0-501b-a23b":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "beam-1.0-501b-a23b":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "reflection/beam-1.0-501b-a23b-20261016":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "beam-1.0-501b-a23b-20261016":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "prism-ml/ternary-bonsai-2-9b":{
@@ -2634,21 +2798,21 @@
 },
 "nvidia/nemotron-3.5-super-vl":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":131072,
 "name":"NVIDIA: Nemotron 3.5 Super VL",
 "pricing":{
 "prompt":"0.00000015",
-"completion":"0.00000047",
+"completion":"0.00000045",
 "input_cache_read":"0.00000002"
 }
 },
 "nemotron-3.5-super-vl":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":131072,
 "name":"NVIDIA: Nemotron 3.5 Super VL",
 "pricing":{
 "prompt":"0.00000015",
-"completion":"0.00000047",
+"completion":"0.00000045",
 "input_cache_read":"0.00000002"
 }
 },
@@ -2663,11 +2827,11 @@
 },
 "nemotron-3.5-super-vl-20261015":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":131072,
 "name":"NVIDIA: Nemotron 3.5 Super VL",
 "pricing":{
 "prompt":"0.00000015",
-"completion":"0.00000047",
+"completion":"0.00000045",
 "input_cache_read":"0.00000002"
 }
 },
@@ -2689,104 +2853,22 @@
 "completion":"0"
 }
 },
-"unbiased/pareto-26.10":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"pareto-26.10":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"unbiased/pareto-26.10-20261015":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"pareto-26.10-20261015":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
 "~unbiased/pareto-latest":{
-"context_length":1048576,
-"max_completion_tokens":131072,
+"context_length":262144,
+"max_completion_tokens":null,
 "name":"Pareto Latest",
 "pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
+"prompt":"-1",
+"completion":"-1"
 }
 },
 "pareto-latest":{
-"context_length":1048576,
-"max_completion_tokens":131072,
+"context_length":262144,
+"max_completion_tokens":null,
 "name":"Pareto Latest",
 "pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"unbiased/pareto-26.9":{
-"context_length":262144,
-"max_completion_tokens":131072,
-"name":"Pareto 26.9",
-"pricing":{
-"prompt":"0.0000025",
-"completion":"0.0000075",
-"input_cache_read":"0.00000025"
-}
-},
-"pareto-26.9":{
-"context_length":262144,
-"max_completion_tokens":131072,
-"name":"Pareto 26.9",
-"pricing":{
-"prompt":"0.0000025",
-"completion":"0.0000075",
-"input_cache_read":"0.00000025"
-}
-},
-"unbiased/pareto-26.9-20260917":{
-"context_length":262144,
-"max_completion_tokens":131072,
-"name":"Pareto 26.9",
-"pricing":{
-"prompt":"0.0000025",
-"completion":"0.0000075",
-"input_cache_read":"0.00000025"
-}
-},
-"pareto-26.9-20260917":{
-"context_length":262144,
-"max_completion_tokens":131072,
-"name":"Pareto 26.9",
-"pricing":{
-"prompt":"0.0000025",
-"completion":"0.0000075",
-"input_cache_read":"0.00000025"
+"prompt":"-1",
+"completion":"-1"
 }
 },
 "liquid/lfm-2.5-24b-a2b":{
@@ -3304,83 +3386,43 @@
 }
 },
 "inclusionai/ling-3.1-flash":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.00000006",
-"completion":"0.00000018",
-"input_cache_read":"0.000000012"
+"prompt":"0.000000075",
+"completion":"0.000000225",
+"input_cache_read":"0.000000015"
 }
 },
 "ling-3.1-flash":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.00000006",
-"completion":"0.00000018",
-"input_cache_read":"0.000000012"
+"prompt":"0.000000075",
+"completion":"0.000000225",
+"input_cache_read":"0.000000015"
 }
 },
 "inclusionai/ling-3.1-flash-20261002":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.00000006",
-"completion":"0.00000018",
-"input_cache_read":"0.000000012"
+"prompt":"0.000000075",
+"completion":"0.000000225",
+"input_cache_read":"0.000000015"
 }
 },
 "ling-3.1-flash-20261002":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.00000006",
-"completion":"0.00000018",
-"input_cache_read":"0.000000012"
-}
-},
-"unbiased/pareto-26.10-preview":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10 Preview",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"pareto-26.10-preview":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10 Preview",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"unbiased/pareto-26.10-preview-20260929":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10 Preview",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
-}
-},
-"pareto-26.10-preview-20260929":{
-"context_length":1048576,
-"max_completion_tokens":131072,
-"name":"Pareto 26.10 Preview",
-"pricing":{
-"prompt":"0.0000008",
-"completion":"0.0000032",
-"input_cache_read":"0.00000003"
+"prompt":"0.000000075",
+"completion":"0.000000225",
+"input_cache_read":"0.000000015"
 }
 },
 "openai/gpt-6.1-sol-pro":{
@@ -4970,9 +5012,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek Pro Latest",
 "pricing":{
-"prompt":"0.0000001188",
-"completion":"0.000008",
-"input_cache_read":"0.00000012"
+"prompt":"0.0000000999",
+"completion":"0.000005",
+"input_cache_read":"0.0000000999"
 }
 },
 "deepseek-pro-latest":{
@@ -4980,9 +5022,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek Pro Latest",
 "pricing":{
-"prompt":"0.0000001188",
-"completion":"0.000008",
-"input_cache_read":"0.00000012"
+"prompt":"0.0000000999",
+"completion":"0.000005",
+"input_cache_read":"0.0000000999"
 }
 },
 "~deepseek/deepseek-flash-latest":{
@@ -5415,22 +5457,22 @@
 },
 "deepseek/deepseek-v4.1-flash":{
 "context_length":1048576,
-"max_completion_tokens":393216,
+"max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4.1 Flash",
 "pricing":{
-"prompt":"0.0000000498",
-"completion":"0.0000001992",
-"input_cache_read":"0.000000000996"
+"prompt":"0.000000051",
+"completion":"0.000000567",
+"input_cache_read":"0.000000018"
 }
 },
 "deepseek-v4.1-flash":{
 "context_length":1048576,
-"max_completion_tokens":393216,
+"max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4.1 Flash",
 "pricing":{
-"prompt":"0.0000000498",
-"completion":"0.0000001992",
-"input_cache_read":"0.000000000996"
+"prompt":"0.000000051",
+"completion":"0.000000567",
+"input_cache_read":"0.000000018"
 }
 },
 "deepseek/deepseek-v4.1-flash-20260910":{
@@ -5445,12 +5487,12 @@
 },
 "deepseek-v4.1-flash-20260910":{
 "context_length":1048576,
-"max_completion_tokens":393216,
+"max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4.1 Flash",
 "pricing":{
-"prompt":"0.0000000498",
-"completion":"0.0000001992",
-"input_cache_read":"0.000000000996"
+"prompt":"0.000000051",
+"completion":"0.000000567",
+"input_cache_read":"0.000000018"
 }
 },
 "deepseek/deepseek-v4.1-flash:batch":{
@@ -5913,7 +5955,7 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.0025",
+"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -5924,7 +5966,7 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.0025",
+"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -5935,7 +5977,7 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.0025",
+"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -5946,7 +5988,7 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.0025",
+"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -6273,8 +6315,8 @@
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM Flash Latest",
 "pricing":{
-"prompt":"0.0000000399",
-"completion":"0.0000000784",
+"prompt":"0.0000000356",
+"completion":"0.0000000815",
 "input_cache_read":"0.00000003"
 }
 },
@@ -6283,8 +6325,8 @@
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM Flash Latest",
 "pricing":{
-"prompt":"0.0000000399",
-"completion":"0.0000000784",
+"prompt":"0.0000000356",
+"completion":"0.0000000815",
 "input_cache_read":"0.00000003"
 }
 },
@@ -6330,21 +6372,21 @@
 },
 "z-ai/glm-5.3-flash":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943717,
 "name":"Z.ai: GLM 5.3 Flash",
 "pricing":{
-"prompt":"0.0000000399",
-"completion":"0.0000000784",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
 "glm-5.3-flash":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943717,
 "name":"Z.ai: GLM 5.3 Flash",
 "pricing":{
-"prompt":"0.0000000399",
-"completion":"0.0000000784",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
@@ -6360,11 +6402,11 @@
 },
 "glm-5.3-flash-20260826":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943717,
 "name":"Z.ai: GLM 5.3 Flash",
 "pricing":{
-"prompt":"0.0000000399",
-"completion":"0.0000000784",
+"prompt":"0.00000015",
+"completion":"0.0000005",
 "input_cache_read":"0.00000003"
 }
 },
@@ -6662,22 +6704,22 @@
 },
 "qwen/qwen3.8-27b":{
 "context_length":1024000,
-"max_completion_tokens":131072,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.8 27B",
 "pricing":{
-"prompt":"0.000000035",
-"completion":"0.0000015",
-"input_cache_read":"0.0000000175"
+"prompt":"0.00000006",
+"completion":"0.00000196",
+"input_cache_read":"0.000000059"
 }
 },
 "qwen3.8-27b":{
 "context_length":1024000,
-"max_completion_tokens":131072,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.8 27B",
 "pricing":{
-"prompt":"0.000000035",
-"completion":"0.0000015",
-"input_cache_read":"0.0000000175"
+"prompt":"0.00000006",
+"completion":"0.00000196",
+"input_cache_read":"0.000000059"
 }
 },
 "qwen/qwen3.8-27b-20260814":{
@@ -6692,12 +6734,12 @@
 },
 "qwen3.8-27b-20260814":{
 "context_length":1024000,
-"max_completion_tokens":131072,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.8 27B",
 "pricing":{
-"prompt":"0.000000035",
-"completion":"0.0000015",
-"input_cache_read":"0.0000000175"
+"prompt":"0.00000006",
+"completion":"0.00000196",
+"input_cache_read":"0.000000059"
 }
 },
 "qwen/qwen3.8-27b:batch":{
@@ -6853,8 +6895,8 @@
 }
 },
 "qwen/qwen3.8-2.4t-a95b":{
-"context_length":1048576,
-"max_completion_tokens":65536,
+"context_length":1000000,
+"max_completion_tokens":900000,
 "name":"Qwen: Qwen3.8 2.4T A95B",
 "pricing":{
 "prompt":"0.000002",
@@ -6863,8 +6905,8 @@
 }
 },
 "qwen3.8-2.4t-a95b":{
-"context_length":1048576,
-"max_completion_tokens":65536,
+"context_length":1000000,
+"max_completion_tokens":900000,
 "name":"Qwen: Qwen3.8 2.4T A95B",
 "pricing":{
 "prompt":"0.000002",
@@ -6873,8 +6915,8 @@
 }
 },
 "qwen/qwen3.8-2.4t-a95b-20260812":{
-"context_length":1048576,
-"max_completion_tokens":65536,
+"context_length":1000000,
+"max_completion_tokens":900000,
 "name":"Qwen: Qwen3.8 2.4T A95B",
 "pricing":{
 "prompt":"0.000002",
@@ -6883,8 +6925,8 @@
 }
 },
 "qwen3.8-2.4t-a95b-20260812":{
-"context_length":1048576,
-"max_completion_tokens":65536,
+"context_length":1000000,
+"max_completion_tokens":900000,
 "name":"Qwen: Qwen3.8 2.4T A95B",
 "pricing":{
 "prompt":"0.000002",
@@ -6894,42 +6936,42 @@
 },
 "deepseek/deepseek-v4-pro-0813":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.00000132",
-"completion":"0.00000396",
-"input_cache_read":"0.000000044"
+"prompt":"0.0000000999",
+"completion":"0.000005",
+"input_cache_read":"0.0000000999"
 }
 },
 "deepseek-v4-pro-0813":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.00000132",
-"completion":"0.00000396",
-"input_cache_read":"0.000000044"
+"prompt":"0.0000000999",
+"completion":"0.000005",
+"input_cache_read":"0.0000000999"
 }
 },
 "deepseek/deepseek-v4-pro-20260813":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.00000132",
-"completion":"0.00000396",
-"input_cache_read":"0.000000044"
+"prompt":"0.0000000999",
+"completion":"0.000005",
+"input_cache_read":"0.0000000999"
 }
 },
 "deepseek-v4-pro-20260813":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.00000132",
-"completion":"0.00000396",
-"input_cache_read":"0.000000044"
+"prompt":"0.0000000999",
+"completion":"0.000005",
+"input_cache_read":"0.0000000999"
 }
 },
 "x-ai/grok-4.6":{
@@ -7051,9 +7093,9 @@
 "max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000007",
+"prompt":"0.00000005",
 "completion":"0.0000002",
-"input_cache_read":"0.00000004"
+"input_cache_read":"0.00000001"
 }
 },
 "nemotron-3.5-lightning":{
@@ -7061,9 +7103,9 @@
 "max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000007",
+"prompt":"0.00000005",
 "completion":"0.0000002",
-"input_cache_read":"0.00000004"
+"input_cache_read":"0.00000001"
 }
 },
 "nvidia/nemotron-3.5-lightning-20260807":{
@@ -7080,9 +7122,9 @@
 "max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000007",
+"prompt":"0.00000005",
 "completion":"0.0000002",
-"input_cache_read":"0.00000004"
+"input_cache_read":"0.00000001"
 }
 },
 "nvidia/nemotron-3.5-lightning:free":{
@@ -7189,21 +7231,21 @@
 },
 "meta/muse-glimmer-30b":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Meta: Muse Glimmer 30B",
 "pricing":{
-"prompt":"0.00000035",
-"completion":"0.0000015",
+"prompt":"0.0000003",
+"completion":"0.0000012",
 "input_cache_read":"0.00000004"
 }
 },
 "muse-glimmer-30b":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Meta: Muse Glimmer 30B",
 "pricing":{
-"prompt":"0.00000035",
-"completion":"0.0000015",
+"prompt":"0.0000003",
+"completion":"0.0000012",
 "input_cache_read":"0.00000004"
 }
 },
@@ -7219,11 +7261,11 @@
 },
 "muse-glimmer-30b-20260810":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Meta: Muse Glimmer 30B",
 "pricing":{
-"prompt":"0.00000035",
-"completion":"0.0000015",
+"prompt":"0.0000003",
+"completion":"0.0000012",
 "input_cache_read":"0.00000004"
 }
 },
@@ -7336,9 +7378,9 @@
 "max_completion_tokens":131072,
 "name":"DeepSeek: DeepSeek V4 Flash Latest",
 "pricing":{
-"prompt":"0.000000044",
-"completion":"0.000000132",
-"input_cache_read":"0.0000000014"
+"prompt":"0.00000004532",
+"completion":"0.00000013596",
+"input_cache_read":"0.000000001442"
 }
 },
 "deepseek-v4-flash-latest":{
@@ -7346,9 +7388,9 @@
 "max_completion_tokens":131072,
 "name":"DeepSeek: DeepSeek V4 Flash Latest",
 "pricing":{
-"prompt":"0.000000044",
-"completion":"0.000000132",
-"input_cache_read":"0.0000000014"
+"prompt":"0.00000004532",
+"completion":"0.00000013596",
+"input_cache_read":"0.000000001442"
 }
 },
 "deepseek/deepseek-v4-flash-0731":{
@@ -7356,8 +7398,8 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash 0731",
 "pricing":{
-"prompt":"0.0000000443",
-"completion":"0.0000003",
+"prompt":"0.0000000456",
+"completion":"0.00000027",
 "input_cache_read":"0.000000035"
 }
 },
@@ -7366,8 +7408,8 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash 0731",
 "pricing":{
-"prompt":"0.0000000443",
-"completion":"0.0000003",
+"prompt":"0.0000000456",
+"completion":"0.00000027",
 "input_cache_read":"0.000000035"
 }
 },
@@ -7386,8 +7428,8 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash 0731",
 "pricing":{
-"prompt":"0.0000000443",
-"completion":"0.0000003",
+"prompt":"0.0000000456",
+"completion":"0.00000027",
 "input_cache_read":"0.000000035"
 }
 },
@@ -7887,7 +7929,7 @@
 }
 },
 "thinkingmachines/inkling":{
-"context_length":524288,
+"context_length":1048576,
 "max_completion_tokens":471859,
 "name":"Thinking Machines: Inkling",
 "pricing":{
@@ -7897,7 +7939,7 @@
 }
 },
 "inkling":{
-"context_length":524288,
+"context_length":1048576,
 "max_completion_tokens":471859,
 "name":"Thinking Machines: Inkling",
 "pricing":{
@@ -7907,7 +7949,7 @@
 }
 },
 "thinkingmachines/inkling-20260715":{
-"context_length":524288,
+"context_length":1048576,
 "max_completion_tokens":471859,
 "name":"Thinking Machines: Inkling",
 "pricing":{
@@ -7917,7 +7959,7 @@
 }
 },
 "inkling-20260715":{
-"context_length":524288,
+"context_length":1048576,
 "max_completion_tokens":471859,
 "name":"Thinking Machines: Inkling",
 "pricing":{
@@ -8962,42 +9004,106 @@
 },
 "tencent/hy3":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":128000,
 "name":"Tencent: Hy3",
 "pricing":{
-"prompt":"0.00000014",
-"completion":"0.00000058",
-"input_cache_read":"0.000000035"
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625",
+"overrides":[
+{
+"utc_start":0,
+"utc_end":1600,
+"prompt":"0.000000132",
+"completion":"0.000000528",
+"input_cache_read":"0.000000033"
+},
+{
+"utc_start":1600,
+"utc_end":0,
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625"
+}
+]
 }
 },
 "hy3":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":128000,
 "name":"Tencent: Hy3",
 "pricing":{
-"prompt":"0.00000014",
-"completion":"0.00000058",
-"input_cache_read":"0.000000035"
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625",
+"overrides":[
+{
+"utc_start":0,
+"utc_end":1600,
+"prompt":"0.000000132",
+"completion":"0.000000528",
+"input_cache_read":"0.000000033"
+},
+{
+"utc_start":1600,
+"utc_end":0,
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625"
+}
+]
 }
 },
 "tencent/hy3-20260706":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":128000,
 "name":"Tencent: Hy3",
 "pricing":{
-"prompt":"0.00000014",
-"completion":"0.00000058",
-"input_cache_read":"0.000000035"
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625",
+"overrides":[
+{
+"utc_start":0,
+"utc_end":1600,
+"prompt":"0.000000132",
+"completion":"0.000000528",
+"input_cache_read":"0.000000033"
+},
+{
+"utc_start":1600,
+"utc_end":0,
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625"
+}
+]
 }
 },
 "hy3-20260706":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":128000,
 "name":"Tencent: Hy3",
 "pricing":{
-"prompt":"0.00000014",
-"completion":"0.00000058",
-"input_cache_read":"0.000000035"
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625",
+"overrides":[
+{
+"utc_start":0,
+"utc_end":1600,
+"prompt":"0.000000132",
+"completion":"0.000000528",
+"input_cache_read":"0.000000033"
+},
+{
+"utc_start":1600,
+"utc_end":0,
+"prompt":"0.0000000825",
+"completion":"0.00000033",
+"input_cache_read":"0.000000020625"
+}
+]
 }
 },
 "anthropic/claude-sonnet-5":{
@@ -9315,9 +9421,9 @@
 "max_completion_tokens":943718,
 "name":"Z.ai: GLM 5.2",
 "pricing":{
-"prompt":"0.00000062",
-"completion":"0.00000242",
-"input_cache_read":"0.00000014"
+"prompt":"0.000000007",
+"completion":"0.0000068",
+"input_cache_read":"0.000000006"
 }
 },
 "glm-5.2":{
@@ -9325,9 +9431,9 @@
 "max_completion_tokens":943718,
 "name":"Z.ai: GLM 5.2",
 "pricing":{
-"prompt":"0.00000062",
-"completion":"0.00000242",
-"input_cache_read":"0.00000014"
+"prompt":"0.000000007",
+"completion":"0.0000068",
+"input_cache_read":"0.000000006"
 }
 },
 "z-ai/glm-5.2-20260616":{
@@ -9345,9 +9451,9 @@
 "max_completion_tokens":943718,
 "name":"Z.ai: GLM 5.2",
 "pricing":{
-"prompt":"0.00000062",
-"completion":"0.00000242",
-"input_cache_read":"0.00000014"
+"prompt":"0.000000007",
+"completion":"0.0000068",
+"input_cache_read":"0.000000006"
 }
 },
 "z-ai/glm-5.2:batch":{
@@ -9755,7 +9861,7 @@
 }
 },
 "stepfun/step-3.7-flash":{
-"context_length":262144,
+"context_length":256000,
 "max_completion_tokens":230400,
 "name":"StepFun: Step 3.7 Flash",
 "pricing":{
@@ -9765,7 +9871,7 @@
 }
 },
 "step-3.7-flash":{
-"context_length":262144,
+"context_length":256000,
 "max_completion_tokens":230400,
 "name":"StepFun: Step 3.7 Flash",
 "pricing":{
@@ -9775,7 +9881,7 @@
 }
 },
 "stepfun/step-3.7-flash-20260528":{
-"context_length":262144,
+"context_length":256000,
 "max_completion_tokens":230400,
 "name":"StepFun: Step 3.7 Flash",
 "pricing":{
@@ -9785,7 +9891,7 @@
 }
 },
 "step-3.7-flash-20260528":{
-"context_length":262144,
+"context_length":256000,
 "max_completion_tokens":230400,
 "name":"StepFun: Step 3.7 Flash",
 "pricing":{
@@ -10491,9 +10597,9 @@
 "max_completion_tokens":943718,
 "name":"MoonshotAI: Kimi Latest",
 "pricing":{
-"prompt":"0.0000001824",
-"completion":"0.0000110055",
-"input_cache_read":"0.00000018"
+"prompt":"0.0000001453",
+"completion":"0.0000122894",
+"input_cache_read":"0.00000014"
 }
 },
 "kimi-latest":{
@@ -10501,9 +10607,9 @@
 "max_completion_tokens":943718,
 "name":"MoonshotAI: Kimi Latest",
 "pricing":{
-"prompt":"0.0000001824",
-"completion":"0.0000110055",
-"input_cache_read":"0.00000018"
+"prompt":"0.0000001453",
+"completion":"0.0000122894",
+"input_cache_read":"0.00000014"
 }
 },
 "~google/gemini-flash-latest":{
@@ -10642,8 +10748,8 @@
 "name":"Qwen: Qwen3.6 35B A3B",
 "pricing":{
 "prompt":"0.0000001",
-"completion":"0.0000009",
-"input_cache_read":"0.000000025"
+"completion":"0.00000089",
+"input_cache_read":"0.000000035"
 }
 },
 "qwen3.6-35b-a3b":{
@@ -10652,8 +10758,8 @@
 "name":"Qwen: Qwen3.6 35B A3B",
 "pricing":{
 "prompt":"0.0000001",
-"completion":"0.0000009",
-"input_cache_read":"0.000000025"
+"completion":"0.00000089",
+"input_cache_read":"0.000000035"
 }
 },
 "qwen/qwen3.6-35b-a3b-20260415":{
@@ -10662,8 +10768,8 @@
 "name":"Qwen: Qwen3.6 35B A3B",
 "pricing":{
 "prompt":"0.0000001",
-"completion":"0.0000009",
-"input_cache_read":"0.000000025"
+"completion":"0.00000089",
+"input_cache_read":"0.000000035"
 }
 },
 "qwen3.6-35b-a3b-20260415":{
@@ -10672,8 +10778,8 @@
 "name":"Qwen: Qwen3.6 35B A3B",
 "pricing":{
 "prompt":"0.0000001",
-"completion":"0.0000009",
-"input_cache_read":"0.000000025"
+"completion":"0.00000089",
+"input_cache_read":"0.000000035"
 }
 },
 "qwen/qwen3.6-27b":{
@@ -10933,8 +11039,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.0000009",
-"completion":"0.0000015",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -10943,8 +11049,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.0000009",
-"completion":"0.0000015",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -10953,8 +11059,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.0000009",
-"completion":"0.0000015",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -10963,8 +11069,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.0000009",
-"completion":"0.0000015",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -11006,86 +11112,6 @@
 "prompt":"0.00000009",
 "completion":"0.00000018",
 "input_cache_read":"0.000000018"
-}
-},
-"xiaomi/mimo-v2.5-pro":{
-"context_length":262144,
-"max_completion_tokens":235929,
-"name":"Xiaomi: MiMo-V2.5-Pro",
-"pricing":{
-"prompt":"0.00000048",
-"completion":"0.0000018",
-"input_cache_read":"0.000000096"
-}
-},
-"mimo-v2.5-pro":{
-"context_length":262144,
-"max_completion_tokens":235929,
-"name":"Xiaomi: MiMo-V2.5-Pro",
-"pricing":{
-"prompt":"0.00000048",
-"completion":"0.0000018",
-"input_cache_read":"0.000000096"
-}
-},
-"xiaomi/mimo-v2.5-pro-20260422":{
-"context_length":262144,
-"max_completion_tokens":235929,
-"name":"Xiaomi: MiMo-V2.5-Pro",
-"pricing":{
-"prompt":"0.00000048",
-"completion":"0.0000018",
-"input_cache_read":"0.000000096"
-}
-},
-"mimo-v2.5-pro-20260422":{
-"context_length":262144,
-"max_completion_tokens":235929,
-"name":"Xiaomi: MiMo-V2.5-Pro",
-"pricing":{
-"prompt":"0.00000048",
-"completion":"0.0000018",
-"input_cache_read":"0.000000096"
-}
-},
-"xiaomi/mimo-v2.5":{
-"context_length":1000000,
-"max_completion_tokens":65536,
-"name":"Xiaomi: MiMo-V2.5",
-"pricing":{
-"prompt":"0.0000004",
-"completion":"0.000002",
-"input_cache_read":"0.00000008"
-}
-},
-"mimo-v2.5":{
-"context_length":1000000,
-"max_completion_tokens":65536,
-"name":"Xiaomi: MiMo-V2.5",
-"pricing":{
-"prompt":"0.0000004",
-"completion":"0.000002",
-"input_cache_read":"0.00000008"
-}
-},
-"xiaomi/mimo-v2.5-20260422":{
-"context_length":1000000,
-"max_completion_tokens":65536,
-"name":"Xiaomi: MiMo-V2.5",
-"pricing":{
-"prompt":"0.0000004",
-"completion":"0.000002",
-"input_cache_read":"0.00000008"
-}
-},
-"mimo-v2.5-20260422":{
-"context_length":1000000,
-"max_completion_tokens":65536,
-"name":"Xiaomi: MiMo-V2.5",
-"pricing":{
-"prompt":"0.0000004",
-"completion":"0.000002",
-"input_cache_read":"0.00000008"
 }
 },
 "openai/gpt-5.4-image-2":{
@@ -11974,11 +12000,11 @@
 "mistralai/mistral-small-2603":{
 "context_length":262144,
 "max_completion_tokens":209715,
-"name":"Mistral: Mistral Small 4",
+"name":"Mistral: Mistral Small 4 (batch)",
 "pricing":{
-"prompt":"0.00000015",
-"completion":"0.0000006",
-"input_cache_read":"0.000000015"
+"prompt":"0.000000075",
+"completion":"0.0000003",
+"input_cache_read":"0.0000000075"
 }
 },
 "mistral-small-2603":{
@@ -11989,6 +12015,26 @@
 "prompt":"0.00000015",
 "completion":"0.0000006",
 "input_cache_read":"0.000000015"
+}
+},
+"mistralai/mistral-small-2603:batch":{
+"context_length":262144,
+"max_completion_tokens":209715,
+"name":"Mistral: Mistral Small 4 (batch)",
+"pricing":{
+"prompt":"0.000000075",
+"completion":"0.0000003",
+"input_cache_read":"0.0000000075"
+}
+},
+"mistral-small-2603:batch":{
+"context_length":262144,
+"max_completion_tokens":209715,
+"name":"Mistral: Mistral Small 4 (batch)",
+"pricing":{
+"prompt":"0.000000075",
+"completion":"0.0000003",
+"input_cache_read":"0.0000000075"
 }
 },
 "z-ai/glm-5-turbo":{
@@ -12133,38 +12179,42 @@
 },
 "qwen/qwen3.5-9b":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.00000017",
-"completion":"0.00000025"
+"prompt":"0.000000077",
+"completion":"0.000000113",
+"input_cache_read":"0.000000069"
 }
 },
 "qwen3.5-9b":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.00000017",
-"completion":"0.00000025"
+"prompt":"0.000000077",
+"completion":"0.000000113",
+"input_cache_read":"0.000000069"
 }
 },
 "qwen/qwen3.5-9b-20260310":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.00000017",
-"completion":"0.00000025"
+"prompt":"0.000000077",
+"completion":"0.000000113",
+"input_cache_read":"0.000000069"
 }
 },
 "qwen3.5-9b-20260310":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.00000017",
-"completion":"0.00000025"
+"prompt":"0.000000077",
+"completion":"0.000000113",
+"input_cache_read":"0.000000069"
 }
 },
 "openai/gpt-5.4-pro":{
@@ -13176,82 +13226,82 @@
 },
 "qwen/qwen3.5-397b-a17b":{
 "context_length":262144,
-"max_completion_tokens":81920,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.5 397B A17B",
 "pricing":{
-"prompt":"0.00000045",
-"completion":"0.000003",
-"input_cache_read":"0.00000022"
+"prompt":"0.0000005",
+"completion":"0.0000036",
+"input_cache_read":"0.0000003"
 }
 },
 "qwen3.5-397b-a17b":{
 "context_length":262144,
-"max_completion_tokens":81920,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.5 397B A17B",
 "pricing":{
-"prompt":"0.00000045",
-"completion":"0.000003",
-"input_cache_read":"0.00000022"
+"prompt":"0.0000005",
+"completion":"0.0000036",
+"input_cache_read":"0.0000003"
 }
 },
 "qwen/qwen3.5-397b-a17b-20260216":{
 "context_length":262144,
-"max_completion_tokens":81920,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.5 397B A17B",
 "pricing":{
-"prompt":"0.00000045",
-"completion":"0.000003",
-"input_cache_read":"0.00000022"
+"prompt":"0.0000005",
+"completion":"0.0000036",
+"input_cache_read":"0.0000003"
 }
 },
 "qwen3.5-397b-a17b-20260216":{
 "context_length":262144,
-"max_completion_tokens":81920,
+"max_completion_tokens":235929,
 "name":"Qwen: Qwen3.5 397B A17B",
 "pricing":{
-"prompt":"0.00000045",
-"completion":"0.000003",
-"input_cache_read":"0.00000022"
+"prompt":"0.0000005",
+"completion":"0.0000036",
+"input_cache_read":"0.0000003"
 }
 },
 "minimax/minimax-m2.5":{
-"context_length":198000,
-"max_completion_tokens":32768,
+"context_length":65536,
+"max_completion_tokens":58982,
 "name":"MiniMax: MiniMax M2.5",
 "pricing":{
-"prompt":"0.00000027",
-"completion":"0.00000095",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000006"
 }
 },
 "minimax-m2.5":{
-"context_length":198000,
-"max_completion_tokens":32768,
+"context_length":65536,
+"max_completion_tokens":58982,
 "name":"MiniMax: MiniMax M2.5",
 "pricing":{
-"prompt":"0.00000027",
-"completion":"0.00000095",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000006"
 }
 },
 "minimax/minimax-m2.5-20260211":{
-"context_length":198000,
-"max_completion_tokens":32768,
+"context_length":65536,
+"max_completion_tokens":58982,
 "name":"MiniMax: MiniMax M2.5",
 "pricing":{
-"prompt":"0.00000027",
-"completion":"0.00000095",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000006"
 }
 },
 "minimax-m2.5-20260211":{
-"context_length":198000,
-"max_completion_tokens":32768,
+"context_length":65536,
+"max_completion_tokens":58982,
 "name":"MiniMax: MiniMax M2.5",
 "pricing":{
-"prompt":"0.00000027",
-"completion":"0.00000095",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000006"
 }
 },
 "z-ai/glm-5":{
@@ -13414,42 +13464,38 @@
 },
 "moonshotai/kimi-k2.5":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":131072,
 "name":"MoonshotAI: Kimi K2.5",
 "pricing":{
-"prompt":"0.0000005",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
+"prompt":"0.0000006",
+"completion":"0.000003"
 }
 },
 "kimi-k2.5":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":131072,
 "name":"MoonshotAI: Kimi K2.5",
 "pricing":{
-"prompt":"0.0000005",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
+"prompt":"0.0000006",
+"completion":"0.000003"
 }
 },
 "moonshotai/kimi-k2.5-0127":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":131072,
 "name":"MoonshotAI: Kimi K2.5",
 "pricing":{
-"prompt":"0.0000005",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
+"prompt":"0.0000006",
+"completion":"0.000003"
 }
 },
 "kimi-k2.5-0127":{
 "context_length":262144,
-"max_completion_tokens":235929,
+"max_completion_tokens":131072,
 "name":"MoonshotAI: Kimi K2.5",
 "pricing":{
-"prompt":"0.0000005",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
+"prompt":"0.0000006",
+"completion":"0.000003"
 }
 },
 "writer/palmyra-x5":{
@@ -13533,7 +13579,7 @@
 }
 },
 "z-ai/glm-4.7-flash":{
-"context_length":200000,
+"context_length":131072,
 "max_completion_tokens":117964,
 "name":"Z.ai: GLM 4.7 Flash",
 "pricing":{
@@ -13542,7 +13588,7 @@
 }
 },
 "glm-4.7-flash":{
-"context_length":200000,
+"context_length":131072,
 "max_completion_tokens":117964,
 "name":"Z.ai: GLM 4.7 Flash",
 "pricing":{
@@ -13551,7 +13597,7 @@
 }
 },
 "z-ai/glm-4.7-flash-20260119":{
-"context_length":200000,
+"context_length":131072,
 "max_completion_tokens":117964,
 "name":"Z.ai: GLM 4.7 Flash",
 "pricing":{
@@ -13560,7 +13606,7 @@
 }
 },
 "glm-4.7-flash-20260119":{
-"context_length":200000,
+"context_length":131072,
 "max_completion_tokens":117964,
 "name":"Z.ai: GLM 4.7 Flash",
 "pricing":{
@@ -13992,7 +14038,7 @@
 "pricing":{
 "prompt":"0.0000003",
 "completion":"0.0000009",
-"input_cache_read":"0.000000055"
+"input_cache_read":"0.00000005"
 }
 },
 "glm-4.6v":{
@@ -14002,7 +14048,7 @@
 "pricing":{
 "prompt":"0.0000003",
 "completion":"0.0000009",
-"input_cache_read":"0.000000055"
+"input_cache_read":"0.00000005"
 }
 },
 "z-ai/glm-4.6-20251208":{
@@ -14012,7 +14058,7 @@
 "pricing":{
 "prompt":"0.0000003",
 "completion":"0.0000009",
-"input_cache_read":"0.000000055"
+"input_cache_read":"0.00000005"
 }
 },
 "glm-4.6-20251208":{
@@ -14022,7 +14068,7 @@
 "pricing":{
 "prompt":"0.0000003",
 "completion":"0.0000009",
-"input_cache_read":"0.000000055"
+"input_cache_read":"0.00000005"
 }
 },
 "openai/gpt-5.1-codex-max":{
@@ -14110,11 +14156,11 @@
 "mistralai/ministral-8b-2512":{
 "context_length":262144,
 "max_completion_tokens":209715,
-"name":"Mistral: Ministral 3 8B 2512",
+"name":"Mistral: Ministral 3 8B 2512 (batch)",
 "pricing":{
-"prompt":"0.00000015",
-"completion":"0.00000015",
-"input_cache_read":"0.000000015"
+"prompt":"0.000000075",
+"completion":"0.000000075",
+"input_cache_read":"0.0000000075"
 }
 },
 "ministral-8b-2512":{
@@ -14125,6 +14171,26 @@
 "prompt":"0.00000015",
 "completion":"0.00000015",
 "input_cache_read":"0.000000015"
+}
+},
+"mistralai/ministral-8b-2512:batch":{
+"context_length":262144,
+"max_completion_tokens":209715,
+"name":"Mistral: Ministral 3 8B 2512 (batch)",
+"pricing":{
+"prompt":"0.000000075",
+"completion":"0.000000075",
+"input_cache_read":"0.0000000075"
+}
+},
+"ministral-8b-2512:batch":{
+"context_length":262144,
+"max_completion_tokens":209715,
+"name":"Mistral: Ministral 3 8B 2512 (batch)",
+"pricing":{
+"prompt":"0.000000075",
+"completion":"0.000000075",
+"input_cache_read":"0.0000000075"
 }
 },
 "mistralai/ministral-3b-2512":{
@@ -14150,11 +14216,11 @@
 "mistralai/mistral-large-2512":{
 "context_length":262144,
 "max_completion_tokens":209715,
-"name":"Mistral: Mistral Large 3 2512",
+"name":"Mistral: Mistral Large 3 2512 (batch)",
 "pricing":{
-"prompt":"0.0000005",
-"completion":"0.0000015",
-"input_cache_read":"0.00000005"
+"prompt":"0.00000025",
+"completion":"0.00000075",
+"input_cache_read":"0.000000025"
 }
 },
 "mistral-large-2512":{
@@ -14165,6 +14231,26 @@
 "prompt":"0.0000005",
 "completion":"0.0000015",
 "input_cache_read":"0.00000005"
+}
+},
+"mistralai/mistral-large-2512:batch":{
+"context_length":262144,
+"max_completion_tokens":209715,
+"name":"Mistral: Mistral Large 3 2512 (batch)",
+"pricing":{
+"prompt":"0.00000025",
+"completion":"0.00000075",
+"input_cache_read":"0.000000025"
+}
+},
+"mistral-large-2512:batch":{
+"context_length":262144,
+"max_completion_tokens":209715,
+"name":"Mistral: Mistral Large 3 2512 (batch)",
+"pricing":{
+"prompt":"0.00000025",
+"completion":"0.00000075",
+"input_cache_read":"0.000000025"
 }
 },
 "deepseek/deepseek-v3.2":{
@@ -14505,46 +14591,6 @@
 "completion":"0.000002",
 "web_search":"0.01",
 "input_cache_read":"0.00000003"
-}
-},
-"moonshotai/kimi-k2-thinking":{
-"context_length":262144,
-"max_completion_tokens":98304,
-"name":"MoonshotAI: Kimi K2 Thinking",
-"pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
-}
-},
-"kimi-k2-thinking":{
-"context_length":262144,
-"max_completion_tokens":98304,
-"name":"MoonshotAI: Kimi K2 Thinking",
-"pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
-}
-},
-"moonshotai/kimi-k2-thinking-20251106":{
-"context_length":262144,
-"max_completion_tokens":98304,
-"name":"MoonshotAI: Kimi K2 Thinking",
-"pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
-}
-},
-"kimi-k2-thinking-20251106":{
-"context_length":262144,
-"max_completion_tokens":98304,
-"name":"MoonshotAI: Kimi K2 Thinking",
-"pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000025",
-"input_cache_read":"0.00000015"
 }
 },
 "amazon/nova-premier-v1":{
@@ -14888,7 +14934,7 @@
 }
 },
 "z-ai/glm-4.6":{
-"context_length":204800,
+"context_length":202752,
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM 4.6",
 "pricing":{
@@ -14898,7 +14944,7 @@
 }
 },
 "glm-4.6":{
-"context_length":204800,
+"context_length":202752,
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM 4.6",
 "pricing":{
@@ -15291,26 +15337,6 @@
 "input_cache_read":"0.00000013"
 }
 },
-"mistralai/mistral-medium-3.1":{
-"context_length":131072,
-"max_completion_tokens":104857,
-"name":"Mistral: Mistral Medium 3.1",
-"pricing":{
-"prompt":"0.00000044",
-"completion":"0.0000022",
-"input_cache_read":"0.000000044"
-}
-},
-"mistral-medium-3.1":{
-"context_length":131072,
-"max_completion_tokens":104857,
-"name":"Mistral: Mistral Medium 3.1",
-"pricing":{
-"prompt":"0.00000044",
-"completion":"0.0000022",
-"input_cache_read":"0.000000044"
-}
-},
 "z-ai/glm-4.5v":{
 "context_length":65536,
 "max_completion_tokens":16384,
@@ -15543,8 +15569,9 @@
 "max_completion_tokens":117964,
 "name":"OpenAI: gpt-oss-120b",
 "pricing":{
-"prompt":"0.00000009",
-"completion":"0.00000036"
+"prompt":"0.00000005",
+"completion":"0.00000025",
+"input_cache_read":"0.00000005"
 }
 },
 "openai/gpt-oss-120b:batch":{
@@ -15683,11 +15710,11 @@
 "mistralai/codestral-2508":{
 "context_length":256000,
 "max_completion_tokens":204800,
-"name":"Mistral: Codestral 2508",
+"name":"Mistral: Codestral 2508 (batch)",
 "pricing":{
-"prompt":"0.0000003",
-"completion":"0.0000009",
-"input_cache_read":"0.00000003"
+"prompt":"0.00000015",
+"completion":"0.00000045",
+"input_cache_read":"0.000000015"
 }
 },
 "codestral-2508":{
@@ -15698,6 +15725,26 @@
 "prompt":"0.0000003",
 "completion":"0.0000009",
 "input_cache_read":"0.00000003"
+}
+},
+"mistralai/codestral-2508:batch":{
+"context_length":256000,
+"max_completion_tokens":204800,
+"name":"Mistral: Codestral 2508 (batch)",
+"pricing":{
+"prompt":"0.00000015",
+"completion":"0.00000045",
+"input_cache_read":"0.000000015"
+}
+},
+"codestral-2508:batch":{
+"context_length":256000,
+"max_completion_tokens":204800,
+"name":"Mistral: Codestral 2508 (batch)",
+"pricing":{
+"prompt":"0.00000015",
+"completion":"0.00000045",
+"input_cache_read":"0.000000015"
 }
 },
 "qwen/qwen3-coder-30b-a3b-instruct":{
@@ -15763,9 +15810,9 @@
 "max_completion_tokens":98304,
 "name":"Z.ai: GLM 4.5 Air",
 "pricing":{
-"prompt":"0.00000013",
-"completion":"0.00000085",
-"input_cache_read":"0.000000025"
+"prompt":"0.0000002",
+"completion":"0.0000011",
+"input_cache_read":"0.00000003"
 }
 },
 "glm-4.5-air":{
@@ -15773,27 +15820,9 @@
 "max_completion_tokens":98304,
 "name":"Z.ai: GLM 4.5 Air",
 "pricing":{
-"prompt":"0.00000013",
-"completion":"0.00000085",
-"input_cache_read":"0.000000025"
-}
-},
-"qwen/qwen3-235b-a22b-thinking-2507":{
-"context_length":128000,
-"max_completion_tokens":16384,
-"name":"Qwen: Qwen3 235B A22B Thinking 2507",
-"pricing":{
-"prompt":"0.00000045",
-"completion":"0.0000035"
-}
-},
-"qwen3-235b-a22b-thinking-2507":{
-"context_length":128000,
-"max_completion_tokens":16384,
-"name":"Qwen: Qwen3 235B A22B Thinking 2507",
-"pricing":{
-"prompt":"0.00000045",
-"completion":"0.0000035"
+"prompt":"0.0000002",
+"completion":"0.0000011",
+"input_cache_read":"0.00000003"
 }
 },
 "qwen/qwen3-coder":{
@@ -15980,6 +16009,26 @@
 "pricing":{
 "prompt":"0.0000002",
 "completion":"0.0000009"
+}
+},
+"tngtech/deepseek-r1t2-chimera":{
+"context_length":131072,
+"max_completion_tokens":32768,
+"name":"TNG: DeepSeek R1T2 Chimera",
+"pricing":{
+"prompt":"0.000001",
+"completion":"0.000002625",
+"input_cache_read":"0.00000002"
+}
+},
+"deepseek-r1t2-chimera":{
+"context_length":131072,
+"max_completion_tokens":32768,
+"name":"TNG: DeepSeek R1T2 Chimera",
+"pricing":{
+"prompt":"0.000001",
+"completion":"0.000002625",
+"input_cache_read":"0.00000002"
 }
 },
 "morph/morph-v3-large":{
@@ -16320,40 +16369,20 @@
 },
 "deepseek/deepseek-r1-0528":{
 "context_length":163840,
-"max_completion_tokens":32000,
+"max_completion_tokens":147456,
 "name":"DeepSeek: R1 0528",
 "pricing":{
-"prompt":"0.000000571",
-"completion":"0.000002286"
+"prompt":"0.0000005",
+"completion":"0.00000218"
 }
 },
 "deepseek-r1-0528":{
 "context_length":163840,
-"max_completion_tokens":32000,
+"max_completion_tokens":147456,
 "name":"DeepSeek: R1 0528",
 "pricing":{
-"prompt":"0.000000571",
-"completion":"0.000002286"
-}
-},
-"mistralai/mistral-medium-3":{
-"context_length":131072,
-"max_completion_tokens":104857,
-"name":"Mistral: Mistral Medium 3",
-"pricing":{
-"prompt":"0.00000044",
-"completion":"0.0000022",
-"input_cache_read":"0.000000044"
-}
-},
-"mistral-medium-3":{
-"context_length":131072,
-"max_completion_tokens":104857,
-"name":"Mistral: Mistral Medium 3",
-"pricing":{
-"prompt":"0.00000044",
-"completion":"0.0000022",
-"input_cache_read":"0.000000044"
+"prompt":"0.0000005",
+"completion":"0.00000218"
 }
 },
 "meta-llama/llama-guard-4-12b":{
@@ -17014,22 +17043,20 @@
 },
 "google/gemma-3-27b-it":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Google: Gemma 3 27B",
 "pricing":{
 "prompt":"0.00000008",
-"completion":"0.00000045",
-"input_cache_read":"0.00000004"
+"completion":"0.00000016"
 }
 },
 "gemma-3-27b-it":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Google: Gemma 3 27B",
 "pricing":{
 "prompt":"0.00000008",
-"completion":"0.00000045",
-"input_cache_read":"0.00000004"
+"completion":"0.00000016"
 }
 },
 "thedrummer/skyfall-36b-v2":{
@@ -17428,22 +17455,22 @@
 },
 "meta-llama/llama-3.3-70b-instruct":{
 "context_length":131072,
-"max_completion_tokens":115200,
+"max_completion_tokens":32768,
 "name":"Meta: Llama 3.3 70B Instruct",
 "pricing":{
-"prompt":"0.00000071",
-"completion":"0.00000071",
-"input_cache_read":"0.00000071"
+"prompt":"0.00000059",
+"completion":"0.00000079",
+"input_cache_read":"0.000000295"
 }
 },
 "llama-3.3-70b-instruct":{
 "context_length":131072,
-"max_completion_tokens":115200,
+"max_completion_tokens":32768,
 "name":"Meta: Llama 3.3 70B Instruct",
 "pricing":{
-"prompt":"0.00000071",
-"completion":"0.00000071",
-"input_cache_read":"0.00000071"
+"prompt":"0.00000059",
+"completion":"0.00000079",
+"input_cache_read":"0.000000295"
 }
 },
 "amazon/nova-lite-v1":{
@@ -17744,20 +17771,22 @@
 },
 "meta-llama/llama-3.1-8b-instruct":{
 "context_length":131072,
-"max_completion_tokens":16384,
+"max_completion_tokens":117964,
 "name":"Meta: Llama 3.1 8B Instruct",
 "pricing":{
-"prompt":"0.00000002",
-"completion":"0.00000004"
+"prompt":"0.00000005",
+"completion":"0.00000008",
+"input_cache_read":"0.000000025"
 }
 },
 "llama-3.1-8b-instruct":{
 "context_length":131072,
-"max_completion_tokens":16384,
+"max_completion_tokens":117964,
 "name":"Meta: Llama 3.1 8B Instruct",
 "pricing":{
-"prompt":"0.00000002",
-"completion":"0.00000004"
+"prompt":"0.00000005",
+"completion":"0.00000008",
+"input_cache_read":"0.000000025"
 }
 },
 "mistralai/mistral-nemo":{
