@@ -1043,13 +1043,13 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-11-25T13:00:26.720496+00:00",
+    "last_used_at": "2026-11-29T14:00:23.020489+00:00",
     "last_viewed_at": "2026-08-27T18:15:34.184642+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 57,
+    "use_count": 59,
     "view_count": 2
   },
   "llama-cpp": {
@@ -1253,13 +1253,13 @@
     "created_by": null,
     "last_patched_at": "2026-10-14T09:34:47.700406+00:00",
     "last_reused_patch_generation": 4,
-    "last_used_at": "2026-11-28T15:00:26.189655+00:00",
+    "last_used_at": "2026-11-29T15:00:21.708647+00:00",
     "last_viewed_at": "2026-10-27T08:06:26.794007+00:00",
     "patch_count": 15,
     "patch_generation": 4,
     "pinned": false,
     "state": "active",
-    "use_count": 196,
+    "use_count": 197,
     "view_count": 57
   },
   "ocr-and-documents": {

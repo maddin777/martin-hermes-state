@@ -1,6 +1,6 @@
 {
 "https://openrouter.ai/api/v1/models":{
-"ts":1795916613.7693954,
+"ts":1796003029.4381883,
 "caps":{
 "inclusionai/lingsante-3.1-air-vl":{
 "supports_reasoning":true,
@@ -3124,9 +3124,6 @@
 "mandatory":false
 },
 "qwen/qwen3-235b-a22b-2507":{
-"supports_reasoning":false
-},
-"moonshotai/kimi-k2":{
 "supports_reasoning":false
 },
 "cognitivecomputations/dolphin-mistral-24b-venice-edition":{

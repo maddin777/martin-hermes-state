@@ -2066,9 +2066,9 @@
 "max_completion_tokens":943718,
 "name":"MoonshotAI: Kimi K3.1 Pro",
 "pricing":{
-"prompt":"0.0000002403",
-"completion":"0.0000084023",
-"input_cache_read":"0.0000002"
+"prompt":"0.000000253",
+"completion":"0.0000088",
+"input_cache_read":"0.00000018"
 }
 },
 "kimi-k3.1-pro":{
@@ -2076,9 +2076,9 @@
 "max_completion_tokens":943718,
 "name":"MoonshotAI: Kimi K3.1 Pro",
 "pricing":{
-"prompt":"0.0000002403",
-"completion":"0.0000084023",
-"input_cache_read":"0.0000002"
+"prompt":"0.000000253",
+"completion":"0.0000088",
+"input_cache_read":"0.00000018"
 }
 },
 "moonshotai/kimi-k3.1-pro-20261023":{
@@ -2096,9 +2096,9 @@
 "max_completion_tokens":943718,
 "name":"MoonshotAI: Kimi K3.1 Pro",
 "pricing":{
-"prompt":"0.0000002403",
-"completion":"0.0000084023",
-"input_cache_read":"0.0000002"
+"prompt":"0.000000253",
+"completion":"0.0000088",
+"input_cache_read":"0.00000018"
 }
 },
 "moonshotai/kimi-k3.1-pro:batch":{
@@ -9658,21 +9658,21 @@
 },
 "nvidia/nemotron-3-ultra-550b-a55b":{
 "context_length":262144,
-"max_completion_tokens":16384,
+"max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3 Ultra",
 "pricing":{
 "prompt":"0.0000005",
-"completion":"0.0000022",
+"completion":"0.00000215",
 "input_cache_read":"0.0000001"
 }
 },
 "nemotron-3-ultra-550b-a55b":{
 "context_length":262144,
-"max_completion_tokens":16384,
+"max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3 Ultra",
 "pricing":{
 "prompt":"0.0000005",
-"completion":"0.0000022",
+"completion":"0.00000215",
 "input_cache_read":"0.0000001"
 }
 },
@@ -9687,11 +9687,11 @@
 },
 "nemotron-3-ultra-550b-a55b-20260604":{
 "context_length":262144,
-"max_completion_tokens":16384,
+"max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3 Ultra",
 "pricing":{
 "prompt":"0.0000005",
-"completion":"0.0000022",
+"completion":"0.00000215",
 "input_cache_read":"0.0000001"
 }
 },
@@ -12182,9 +12182,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000077",
-"completion":"0.000000113",
-"input_cache_read":"0.000000069"
+"prompt":"0.000000078",
+"completion":"0.000000114",
+"input_cache_read":"0.00000007"
 }
 },
 "qwen3.5-9b":{
@@ -12192,9 +12192,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000077",
-"completion":"0.000000113",
-"input_cache_read":"0.000000069"
+"prompt":"0.000000078",
+"completion":"0.000000114",
+"input_cache_read":"0.00000007"
 }
 },
 "qwen/qwen3.5-9b-20260310":{
@@ -12202,9 +12202,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000077",
-"completion":"0.000000113",
-"input_cache_read":"0.000000069"
+"prompt":"0.000000078",
+"completion":"0.000000114",
+"input_cache_read":"0.00000007"
 }
 },
 "qwen3.5-9b-20260310":{
@@ -12212,9 +12212,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000077",
-"completion":"0.000000113",
-"input_cache_read":"0.000000069"
+"prompt":"0.000000078",
+"completion":"0.000000114",
+"input_cache_read":"0.00000007"
 }
 },
 "openai/gpt-5.4-pro":{
@@ -15603,12 +15603,12 @@
 },
 "gpt-oss-20b":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":65536,
 "name":"OpenAI: gpt-oss-20b",
 "pricing":{
-"prompt":"0.00000003",
-"completion":"0.00000013",
-"input_cache_read":"0.00000003"
+"prompt":"0.000000075",
+"completion":"0.0000003",
+"input_cache_read":"0.0000000375"
 }
 },
 "openai/gpt-oss-20b:batch":{
@@ -15955,24 +15955,6 @@
 "prompt":"0.00000014",
 "completion":"0.0000008",
 "input_cache_read":"0.00000005"
-}
-},
-"moonshotai/kimi-k2":{
-"context_length":131072,
-"max_completion_tokens":98304,
-"name":"MoonshotAI: Kimi K2 0711",
-"pricing":{
-"prompt":"0.00000057",
-"completion":"0.0000023"
-}
-},
-"kimi-k2":{
-"context_length":131072,
-"max_completion_tokens":98304,
-"name":"MoonshotAI: Kimi K2 0711",
-"pricing":{
-"prompt":"0.00000057",
-"completion":"0.0000023"
 }
 },
 "cognitivecomputations/dolphin-mistral-24b-venice-edition":{
