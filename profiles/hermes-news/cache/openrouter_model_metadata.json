@@ -6372,22 +6372,22 @@
 },
 "z-ai/glm-5.3-flash":{
 "context_length":1048576,
-"max_completion_tokens":943717,
+"max_completion_tokens":131072,
 "name":"Z.ai: GLM 5.3 Flash",
 "pricing":{
-"prompt":"0.00000015",
-"completion":"0.0000005",
-"input_cache_read":"0.00000003"
+"prompt":"0.000000105",
+"completion":"0.00000034",
+"input_cache_read":"0.00000002"
 }
 },
 "glm-5.3-flash":{
 "context_length":1048576,
-"max_completion_tokens":943717,
+"max_completion_tokens":131072,
 "name":"Z.ai: GLM 5.3 Flash",
 "pricing":{
-"prompt":"0.00000015",
-"completion":"0.0000005",
-"input_cache_read":"0.00000003"
+"prompt":"0.000000105",
+"completion":"0.00000034",
+"input_cache_read":"0.00000002"
 }
 },
 "z-ai/glm-5.3-flash-20260826":{
@@ -6402,12 +6402,12 @@
 },
 "glm-5.3-flash-20260826":{
 "context_length":1048576,
-"max_completion_tokens":943717,
+"max_completion_tokens":131072,
 "name":"Z.ai: GLM 5.3 Flash",
 "pricing":{
-"prompt":"0.00000015",
-"completion":"0.0000005",
-"input_cache_read":"0.00000003"
+"prompt":"0.000000105",
+"completion":"0.00000034",
+"input_cache_read":"0.00000002"
 }
 },
 "z-ai/glm-5.3-flash:batch":{
@@ -6588,22 +6588,22 @@
 },
 "~z-ai/glm-latest":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":131072,
 "name":"Z.ai: GLM Latest",
 "pricing":{
-"prompt":"0.0000000699",
-"completion":"0.0000014",
-"input_cache_read":"0.0000000689"
+"prompt":"0.0000000698",
+"completion":"0.00000132",
+"input_cache_read":"0.0000000703"
 }
 },
 "glm-latest":{
 "context_length":1048576,
-"max_completion_tokens":943718,
+"max_completion_tokens":131072,
 "name":"Z.ai: GLM Latest",
 "pricing":{
-"prompt":"0.0000000699",
-"completion":"0.0000014",
-"input_cache_read":"0.0000000689"
+"prompt":"0.0000000698",
+"completion":"0.00000132",
+"input_cache_read":"0.0000000703"
 }
 },
 "tencent/hy-mt2-7b":{
@@ -7093,9 +7093,9 @@
 "max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000005",
+"prompt":"0.00000007",
 "completion":"0.0000002",
-"input_cache_read":"0.00000001"
+"input_cache_read":"0.00000004"
 }
 },
 "nemotron-3.5-lightning":{
@@ -7103,9 +7103,9 @@
 "max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000005",
+"prompt":"0.00000007",
 "completion":"0.0000002",
-"input_cache_read":"0.00000001"
+"input_cache_read":"0.00000004"
 }
 },
 "nvidia/nemotron-3.5-lightning-20260807":{
@@ -7122,9 +7122,9 @@
 "max_completion_tokens":235929,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000005",
+"prompt":"0.00000007",
 "completion":"0.0000002",
-"input_cache_read":"0.00000001"
+"input_cache_read":"0.00000004"
 }
 },
 "nvidia/nemotron-3.5-lightning:free":{
@@ -7375,22 +7375,22 @@
 },
 "~deepseek/deepseek-v4-flash-latest":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash Latest",
 "pricing":{
-"prompt":"0.00000004532",
-"completion":"0.00000013596",
-"input_cache_read":"0.000000001442"
+"prompt":"0.0000000456",
+"completion":"0.00000027",
+"input_cache_read":"0.000000035"
 }
 },
 "deepseek-v4-flash-latest":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash Latest",
 "pricing":{
-"prompt":"0.00000004532",
-"completion":"0.00000013596",
-"input_cache_read":"0.000000001442"
+"prompt":"0.0000000456",
+"completion":"0.00000027",
+"input_cache_read":"0.000000035"
 }
 },
 "deepseek/deepseek-v4-flash-0731":{
@@ -9620,42 +9620,6 @@
 "input_cache_write_1h":"0.00001"
 }
 },
-"nvidia/nemotron-3.5-content-safety":{
-"context_length":131072,
-"max_completion_tokens":117964,
-"name":"NVIDIA: Nemotron 3.5 Content Safety",
-"pricing":{
-"prompt":"0.0000002",
-"completion":"0.0000002"
-}
-},
-"nemotron-3.5-content-safety":{
-"context_length":131072,
-"max_completion_tokens":117964,
-"name":"NVIDIA: Nemotron 3.5 Content Safety",
-"pricing":{
-"prompt":"0.0000002",
-"completion":"0.0000002"
-}
-},
-"nvidia/nemotron-3.5-content-safety-20260604":{
-"context_length":131072,
-"max_completion_tokens":117964,
-"name":"NVIDIA: Nemotron 3.5 Content Safety",
-"pricing":{
-"prompt":"0.0000002",
-"completion":"0.0000002"
-}
-},
-"nemotron-3.5-content-safety-20260604":{
-"context_length":131072,
-"max_completion_tokens":117964,
-"name":"NVIDIA: Nemotron 3.5 Content Safety",
-"pricing":{
-"prompt":"0.0000002",
-"completion":"0.0000002"
-}
-},
 "nvidia/nemotron-3-ultra-550b-a55b":{
 "context_length":262144,
 "max_completion_tokens":235929,
@@ -11039,7 +11003,7 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.00000089",
+"prompt":"0.000000888188",
 "completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
@@ -11049,7 +11013,7 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.00000089",
+"prompt":"0.000000888188",
 "completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
@@ -11059,7 +11023,7 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.00000089",
+"prompt":"0.000000888188",
 "completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
@@ -11069,7 +11033,7 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.00000089",
+"prompt":"0.000000888188",
 "completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
@@ -12182,9 +12146,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000085",
-"completion":"0.000000125",
-"input_cache_read":"0.0000000765"
+"prompt":"0.000000079",
+"completion":"0.000000116",
+"input_cache_read":"0.000000071"
 }
 },
 "qwen3.5-9b":{
@@ -12192,9 +12156,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000085",
-"completion":"0.000000125",
-"input_cache_read":"0.0000000765"
+"prompt":"0.000000079",
+"completion":"0.000000116",
+"input_cache_read":"0.000000071"
 }
 },
 "qwen/qwen3.5-9b-20260310":{
@@ -12202,9 +12166,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000085",
-"completion":"0.000000125",
-"input_cache_read":"0.0000000765"
+"prompt":"0.000000079",
+"completion":"0.000000116",
+"input_cache_read":"0.000000071"
 }
 },
 "qwen3.5-9b-20260310":{
@@ -12212,9 +12176,9 @@
 "max_completion_tokens":40960,
 "name":"Qwen: Qwen3.5-9B",
 "pricing":{
-"prompt":"0.000000085",
-"completion":"0.000000125",
-"input_cache_read":"0.0000000765"
+"prompt":"0.000000079",
+"completion":"0.000000116",
+"input_cache_read":"0.000000071"
 }
 },
 "openai/gpt-5.4-pro":{
@@ -13663,9 +13627,9 @@
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM 4.7",
 "pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000022",
-"input_cache_read":"0.00000011"
+"prompt":"0.0000004",
+"completion":"0.00000175",
+"input_cache_read":"0.00000008"
 }
 },
 "glm-4.7":{
@@ -13673,9 +13637,9 @@
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM 4.7",
 "pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000022",
-"input_cache_read":"0.00000011"
+"prompt":"0.0000004",
+"completion":"0.00000175",
+"input_cache_read":"0.00000008"
 }
 },
 "z-ai/glm-4.7-20251222":{
@@ -13683,9 +13647,9 @@
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM 4.7",
 "pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000022",
-"input_cache_read":"0.00000011"
+"prompt":"0.0000004",
+"completion":"0.00000175",
+"input_cache_read":"0.00000008"
 }
 },
 "glm-4.7-20251222":{
@@ -13693,9 +13657,9 @@
 "max_completion_tokens":131072,
 "name":"Z.ai: GLM 4.7",
 "pricing":{
-"prompt":"0.0000006",
-"completion":"0.0000022",
-"input_cache_read":"0.00000011"
+"prompt":"0.0000004",
+"completion":"0.00000175",
+"input_cache_read":"0.00000008"
 }
 },
 "google/gemini-3-flash-preview":{
