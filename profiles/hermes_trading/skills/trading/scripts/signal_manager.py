@@ -27,6 +27,22 @@ from config import DB_PATH, SIGNALS_VALIDATED_PATH, STRATEGY_CONFIG_PATH, MACRO_
 from config import DETERMINISTIC_CHANNELS, MIN_MENTIONS_DETERMINISTIC
 from exit_rules import initial_stop, peak_chandelier_stop, protected_time_stop_price, time_stop_due
 from exit_rules import YT_FADE_MODE, fade_exit_decision, FADE_MAX_LOSS_MULT
+
+
+def _sync_watchlist_after_close(con, pos):
+    """Watchlist-Status nach Positions-Schluss sofort von 'bought' auf 'watching' setzen.
+
+    Spiegel von active_exit_check._close_position. Ohne diesen Schritt bleibt der Titel bis zum
+    naechsten 03:30-Lauf (reactivate_closed_bought, 24h-Cooldown) als 'bought' stehen.
+    Titel mit anderer offener Position bleibt 'bought'. Nur UPDATE; der Aufrufer committet.
+    """
+    con.execute("""
+        UPDATE watchlist SET status='watching'
+        WHERE status='bought'
+          AND (ticker=? OR name=?)
+          AND NOT EXISTS (SELECT 1 FROM positions p WHERE p.status='open' AND p.id != ?
+                          AND (p.ticker=watchlist.ticker OR p.name=watchlist.name))
+    """, (pos["ticker"], pos["name"], pos["id"]))
 CONFIG_PATH = STRATEGY_CONFIG_PATH
 
 
@@ -962,6 +978,7 @@ def check_open_positions(con, cfg):
                         exit_reason=?, pnl_eur=?, pnl_pct=? WHERE id=?
                 """, (fade_px, datetime.now().isoformat(), fade_reason,
                       round(pnl_eur, 2), round(pnl_pct * 100, 2), pos["id"]))
+                _sync_watchlist_after_close(con, pos)
                 con.execute(
                     "UPDATE portfolio SET cash=?, total_value=?, updated_at=? WHERE id=1",
                     (round(cash, 2), compute_total_value(con, cash), datetime.now().isoformat())
@@ -1030,6 +1047,7 @@ def check_open_positions(con, cfg):
                     exit_reason='TIME_STOP', pnl_eur=?, pnl_pct=? WHERE id=?
             """, (exit_price, datetime.now().isoformat(), round(pnl_eur, 2),
                   round(pnl_pct * 100, 2), pos["id"]))
+            _sync_watchlist_after_close(con, pos)
             con.execute(
                 "UPDATE portfolio SET cash=?, total_value=?, updated_at=? WHERE id=1",
                 (round(cash, 2), compute_total_value(con, cash), datetime.now().isoformat())
@@ -1258,6 +1276,7 @@ def check_open_positions(con, cfg):
             """, (current_price, datetime.now().isoformat(),
                   exit_reason, round(pnl_eur, 2),
                   round(pnl_pct * 100, 2), pos["id"]))
+            _sync_watchlist_after_close(con, pos)
 
             # Portfolio-Value live aktualisieren
             new_total = compute_total_value(con, cash)
@@ -1497,6 +1516,7 @@ def _emergency_close_all(con, cfg):
             WHERE id=?
         """, (round(current_price, 2), datetime.now().isoformat(),
               round(pnl_eur, 2), round(pnl_pct * 100, 2), pos["id"]))
+        _sync_watchlist_after_close(con, pos)
 
     # K1 (30.09.2026): Rückfluss zum vorhandenen Cash ADDIEREN. Früher stand hier
     # cash = total_recovered, das vernichtete das gesamte freie Cash.

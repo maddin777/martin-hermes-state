@@ -245,9 +245,10 @@ separat (nur das Top-Band wird je gehandelt). Siehe `top-band-validation.md`.
   Mention deduplizieren, Mentions ohne Watchlist-Zeile zuerst über `company_aliases`
   auflösen, Quoten auf 0–100 % prüfen, Schwellen an eine Mindestmenge koppeln (≈15 Mentions/7
   Tage).
-- **Stale-Status nach Exit:** `bought` wird erst im nächsten Pipeline-Lauf (03:30) über
-  `reactivate_closed_bought()` auf `watching` zurückgesetzt — bis dahin sind `Gekauft N`
-  überhöht. Verlässlich für offene Positionen ist nur `positions WHERE status='open'`
+- **Stale-Status nach Exit:** `bought` wird beim Schließen sofort über
+  `_sync_watchlist_after_close()` (signal_manager.py) bzw. `_close_position()` (active_exit_check.py)
+  auf `watching` zurückgesetzt. `reactivate_closed_bought()` (03:30) ist nur Sicherungsnetz;
+  ein `bought` ohne offene Position ist ein Bug im Close-Pfad. Verlässlich für offene Positionen ist nur `positions WHERE status='open'`
   (und dort nie `SELECT *`: JSON-Spalten blähen den Output auf).
 - **Dry-Run nur gegen eine DB-Kopie** (`cp data/trading.db <scratch>`); ganze Pipeline-Läufe
   sind nicht kopiersicher (Pfade hart kodiert, LLM-Calls, Alerts). Einzelne Funktion per

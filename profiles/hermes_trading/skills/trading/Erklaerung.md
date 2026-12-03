@@ -3069,3 +3069,10 @@ Vorher lief das Dashboard in einem einzigen Thread; jeder POST-Body wurde vor de
 
 ### Backups
 Alle geänderten Dateien als `.bak_ralph_P1013_20260930_1823` neben dem Original.
+
+## 02.12.2026 — Watchlist-Status sofort nach Positions-Schluss zurücksetzen
+
+- **Problem:** Positionen, die in signal_manager.py geschlossen werden (YT-Fade, TIME_STOP, SL/TP-Exit in check_open_positions, DRAWDOWN_EMERGENCY), setzten den Watchlist-Status nicht zurück. Der Titel blieb `bought`, bis der 03:30-Lauf bzw. der 24h-Cooldown in reactivate_closed_bought griff. Beispiel: KO (Exit 01.12. 16:00) stand am 02.12. noch auf `bought`.
+- **Fix:** Helper `_sync_watchlist_after_close(con, pos)` in signal_manager.py, Logik identisch zu active_exit_check._close_position. Aufruf direkt nach jedem Close-UPDATE (4 Stellen). Titel mit anderer offener Position bleibt `bought`.
+- **Test:** gegen DB-Kopie (scratch), nicht gegen Prod. KO nach Close → `watching`; LLY mit offener Position bleibt `bought`. AST-Check ok. Kein Pipeline-Lauf, Prod-DB unverändert.
+- **Erwartung:** Ab dem nächsten Close entfällt die Stale-`bought`-Phase. Bestehende Fälle (KO) bleiben bis zum automatischen Reset am 03.12. 03:30 stehen, das ist bewusst so entschieden. Backup: scratch/signal_manager.py.bak-20261202.

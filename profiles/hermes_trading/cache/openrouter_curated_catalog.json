@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1796175865.403561,
+  "fetched_at": 1796262283.6655545,
   "curated": [
     [
       "anthropic/claude-fable-5.2",
@@ -247,6 +247,10 @@
     ],
     [
       "upstage/solar-mini4",
+      ""
+    ],
+    [
+      "amazon/ergo-1.0",
       ""
     ],
     [
