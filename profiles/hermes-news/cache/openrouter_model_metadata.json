@@ -1,4 +1,44 @@
 {
+"minimax/minimax-m4":{
+"context_length":1000000,
+"max_completion_tokens":524288,
+"name":"MiniMax: MiniMax M4",
+"pricing":{
+"prompt":"0.0000008",
+"completion":"0.0000031",
+"input_cache_read":"0.00000005"
+}
+},
+"minimax-m4":{
+"context_length":1000000,
+"max_completion_tokens":524288,
+"name":"MiniMax: MiniMax M4",
+"pricing":{
+"prompt":"0.0000008",
+"completion":"0.0000031",
+"input_cache_read":"0.00000005"
+}
+},
+"minimax/minimax-m4-20261203":{
+"context_length":1000000,
+"max_completion_tokens":524288,
+"name":"MiniMax: MiniMax M4",
+"pricing":{
+"prompt":"0.0000008",
+"completion":"0.0000031",
+"input_cache_read":"0.00000005"
+}
+},
+"minimax-m4-20261203":{
+"context_length":1000000,
+"max_completion_tokens":524288,
+"name":"MiniMax: MiniMax M4",
+"pricing":{
+"prompt":"0.0000008",
+"completion":"0.0000031",
+"input_cache_read":"0.00000005"
+}
+},
 "~recursive/flint-latest:free":{
 "context_length":262144,
 "max_completion_tokens":235929,
@@ -118,7 +158,6 @@
 "pricing":{
 "prompt":"0.000001",
 "completion":"0.000003",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -129,7 +168,6 @@
 "pricing":{
 "prompt":"0.000001",
 "completion":"0.000003",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -140,7 +178,6 @@
 "pricing":{
 "prompt":"0.000001",
 "completion":"0.000003",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -151,7 +188,6 @@
 "pricing":{
 "prompt":"0.000001",
 "completion":"0.000003",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -308,7 +344,7 @@
 }
 },
 "stepfun/step-5":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":64000,
 "name":"StepFun: Step 5",
 "pricing":{
@@ -318,7 +354,7 @@
 }
 },
 "step-5":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":64000,
 "name":"StepFun: Step 5",
 "pricing":{
@@ -328,7 +364,7 @@
 }
 },
 "stepfun/step-5-20261130":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":64000,
 "name":"StepFun: Step 5",
 "pricing":{
@@ -338,7 +374,7 @@
 }
 },
 "step-5-20261130":{
-"context_length":1000000,
+"context_length":1048576,
 "max_completion_tokens":64000,
 "name":"StepFun: Step 5",
 "pricing":{
@@ -430,7 +466,7 @@
 "upstage/solar-mini-4-5":{
 "context_length":524288,
 "max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4.5 (Preview)",
+"name":"Upstage: Solar Mini 4.5",
 "pricing":{
 "prompt":"0.00000001",
 "completion":"0.00000004",
@@ -440,7 +476,7 @@
 "solar-mini-4-5":{
 "context_length":524288,
 "max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4.5 (Preview)",
+"name":"Upstage: Solar Mini 4.5",
 "pricing":{
 "prompt":"0.00000001",
 "completion":"0.00000004",
@@ -450,7 +486,7 @@
 "upstage/solar-mini-4-5-20261125":{
 "context_length":524288,
 "max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4.5 (Preview)",
+"name":"Upstage: Solar Mini 4.5",
 "pricing":{
 "prompt":"0.00000001",
 "completion":"0.00000004",
@@ -460,7 +496,7 @@
 "solar-mini-4-5-20261125":{
 "context_length":524288,
 "max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4.5 (Preview)",
+"name":"Upstage: Solar Mini 4.5",
 "pricing":{
 "prompt":"0.00000001",
 "completion":"0.00000004",
@@ -1722,7 +1758,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000004"
 }
 },
@@ -1733,7 +1768,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000004"
 }
 },
@@ -1744,7 +1778,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000004"
 }
 },
@@ -1755,7 +1788,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000004"
 }
 },
@@ -1917,43 +1949,43 @@
 }
 },
 "ricursiveai/ripple-65b-preview":{
-"context_length":1048576,
-"max_completion_tokens":131072,
+"context_length":131072,
+"max_completion_tokens":117964,
 "name":"Ricursive: Ripple 65B Preview",
 "pricing":{
-"prompt":"0.0000001",
-"completion":"0.0000003",
-"input_cache_read":"0.000000025"
+"prompt":"0.0000002",
+"completion":"0.0000006",
+"input_cache_read":"0.00000002"
 }
 },
 "ripple-65b-preview":{
-"context_length":1048576,
-"max_completion_tokens":131072,
+"context_length":131072,
+"max_completion_tokens":117964,
 "name":"Ricursive: Ripple 65B Preview",
 "pricing":{
-"prompt":"0.0000001",
-"completion":"0.0000003",
-"input_cache_read":"0.000000025"
+"prompt":"0.0000002",
+"completion":"0.0000006",
+"input_cache_read":"0.00000002"
 }
 },
 "ricursiveai/ripple-65b-preview-20261104":{
-"context_length":1048576,
-"max_completion_tokens":131072,
+"context_length":131072,
+"max_completion_tokens":117964,
 "name":"Ricursive: Ripple 65B Preview",
 "pricing":{
-"prompt":"0.0000001",
-"completion":"0.0000003",
-"input_cache_read":"0.000000025"
+"prompt":"0.0000002",
+"completion":"0.0000006",
+"input_cache_read":"0.00000002"
 }
 },
 "ripple-65b-preview-20261104":{
-"context_length":1048576,
-"max_completion_tokens":131072,
+"context_length":131072,
+"max_completion_tokens":117964,
 "name":"Ricursive: Ripple 65B Preview",
 "pricing":{
-"prompt":"0.0000001",
-"completion":"0.0000003",
-"input_cache_read":"0.000000025"
+"prompt":"0.0000002",
+"completion":"0.0000006",
+"input_cache_read":"0.00000002"
 }
 },
 "tencent/hy4":{
@@ -2651,42 +2683,42 @@
 },
 "reflection/beam-1.0-501b-a23b":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "beam-1.0-501b-a23b":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "reflection/beam-1.0-501b-a23b-20261016":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "beam-1.0-501b-a23b-20261016":{
 "context_length":1048576,
-"max_completion_tokens":131072,
+"max_completion_tokens":943718,
 "name":"Reflection: Beam 1.0 501B A23B",
 "pricing":{
-"prompt":"0.00000025",
+"prompt":"0.0000003",
 "completion":"0.000001",
-"input_cache_read":"0.00000005"
+"input_cache_read":"0.00000004"
 }
 },
 "prism-ml/ternary-bonsai-2-9b":{
@@ -3059,7 +3091,6 @@
 "pricing":{
 "prompt":"0.000004",
 "completion":"0.00002",
-"web_search":"0.01",
 "input_cache_read":"0.0000002"
 }
 },
@@ -3070,7 +3101,6 @@
 "pricing":{
 "prompt":"0.000004",
 "completion":"0.00002",
-"web_search":"0.01",
 "input_cache_read":"0.0000002"
 }
 },
@@ -3081,7 +3111,6 @@
 "pricing":{
 "prompt":"0.000004",
 "completion":"0.00002",
-"web_search":"0.01",
 "input_cache_read":"0.0000002"
 }
 },
@@ -3092,7 +3121,6 @@
 "pricing":{
 "prompt":"0.000004",
 "completion":"0.00002",
-"web_search":"0.01",
 "input_cache_read":"0.0000002"
 }
 },
@@ -3323,9 +3351,9 @@
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.000000225",
-"input_cache_read":"0.000000015"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "ling-3.1-flash":{
@@ -3333,9 +3361,9 @@
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.000000225",
-"input_cache_read":"0.000000015"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "inclusionai/ling-3.1-flash-20261002":{
@@ -3343,9 +3371,9 @@
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.000000225",
-"input_cache_read":"0.000000015"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "ling-3.1-flash-20261002":{
@@ -3353,9 +3381,9 @@
 "max_completion_tokens":262144,
 "name":"inclusionAI: Ling 3.1 Flash",
 "pricing":{
-"prompt":"0.000000075",
-"completion":"0.000000225",
-"input_cache_read":"0.000000015"
+"prompt":"0.0000003",
+"completion":"0.0000009",
+"input_cache_read":"0.00000006"
 }
 },
 "openai/gpt-6.1-sol-pro":{
@@ -3922,46 +3950,6 @@
 "prompt":"0.000003",
 "completion":"0.000006",
 "input_cache_read":"0.00000075"
-}
-},
-"upstage/solar-mini4":{
-"context_length":524288,
-"max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4",
-"pricing":{
-"prompt":"0.00000005",
-"completion":"0.0000002",
-"input_cache_read":"0.000000005"
-}
-},
-"solar-mini4":{
-"context_length":524288,
-"max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4",
-"pricing":{
-"prompt":"0.00000005",
-"completion":"0.0000002",
-"input_cache_read":"0.000000005"
-}
-},
-"upstage/solar-mini4-20260922":{
-"context_length":524288,
-"max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4",
-"pricing":{
-"prompt":"0.00000005",
-"completion":"0.0000002",
-"input_cache_read":"0.000000005"
-}
-},
-"solar-mini4-20260922":{
-"context_length":524288,
-"max_completion_tokens":131072,
-"name":"Upstage: Solar Mini 4",
-"pricing":{
-"prompt":"0.00000005",
-"completion":"0.0000002",
-"input_cache_read":"0.000000005"
 }
 },
 "cohere/command-a-plus":{
@@ -4945,9 +4933,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek Pro Latest",
 "pricing":{
-"prompt":"0.0000002475",
+"prompt":"0.0000002819",
 "completion":"0.0000044",
-"input_cache_read":"0.00000025"
+"input_cache_read":"0.00000028"
 }
 },
 "deepseek-pro-latest":{
@@ -4955,9 +4943,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek Pro Latest",
 "pricing":{
-"prompt":"0.0000002475",
+"prompt":"0.0000002819",
 "completion":"0.0000044",
-"input_cache_read":"0.00000025"
+"input_cache_read":"0.00000028"
 }
 },
 "~deepseek/deepseek-flash-latest":{
@@ -5087,7 +5075,6 @@
 "pricing":{
 "prompt":"0.000008",
 "completion":"0.00004",
-"web_search":"0.01",
 "input_cache_read":"0.0000004",
 "input_cache_write":"0.00001",
 "overrides":[
@@ -5108,7 +5095,6 @@
 "pricing":{
 "prompt":"0.000008",
 "completion":"0.00004",
-"web_search":"0.01",
 "input_cache_read":"0.0000004",
 "input_cache_write":"0.00001",
 "overrides":[
@@ -5129,7 +5115,6 @@
 "pricing":{
 "prompt":"0.000002",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.0000001",
 "input_cache_write":"0.0000025",
 "overrides":[
@@ -5150,7 +5135,6 @@
 "pricing":{
 "prompt":"0.000002",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.0000001",
 "input_cache_write":"0.0000025",
 "overrides":[
@@ -5171,7 +5155,6 @@
 "pricing":{
 "prompt":"0.000001",
 "completion":"0.000005",
-"web_search":"0.01",
 "input_cache_read":"0.00000005",
 "input_cache_write":"0.00000125",
 "overrides":[
@@ -5192,7 +5175,6 @@
 "pricing":{
 "prompt":"0.000001",
 "completion":"0.000005",
-"web_search":"0.01",
 "input_cache_read":"0.00000005",
 "input_cache_write":"0.00000125",
 "overrides":[
@@ -5213,7 +5195,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000005",
-"web_search":"0.01",
 "input_cache_read":"0.00000001",
 "input_cache_write":"0.000000125",
 "overrides":[
@@ -5234,7 +5215,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000005",
-"web_search":"0.01",
 "input_cache_read":"0.00000001",
 "input_cache_write":"0.000000125",
 "overrides":[
@@ -5413,7 +5393,7 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4.1 Flash",
 "pricing":{
-"prompt":"0.000000051",
+"prompt":"0.0000000505",
 "completion":"0.00000048",
 "input_cache_read":"0.000000018"
 }
@@ -5423,7 +5403,7 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4.1 Flash",
 "pricing":{
-"prompt":"0.000000051",
+"prompt":"0.0000000505",
 "completion":"0.00000048",
 "input_cache_read":"0.000000018"
 }
@@ -5443,7 +5423,7 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4.1 Flash",
 "pricing":{
-"prompt":"0.000000051",
+"prompt":"0.0000000505",
 "completion":"0.00000048",
 "input_cache_read":"0.000000018"
 }
@@ -5828,7 +5808,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -5839,7 +5818,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -5850,7 +5828,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -5861,7 +5838,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00000425",
-"web_search":"0.01",
 "input_cache_read":"0.00000015"
 }
 },
@@ -6506,7 +6482,7 @@
 "pricing":{
 "prompt":"0.0000012",
 "completion":"0.000004",
-"input_cache_read":"0.0000001"
+"input_cache_read":"0.00000022"
 }
 },
 "glm-latest":{
@@ -6516,7 +6492,7 @@
 "pricing":{
 "prompt":"0.0000012",
 "completion":"0.000004",
-"input_cache_read":"0.0000001"
+"input_cache_read":"0.00000022"
 }
 },
 "tencent/hy-mt2-7b":{
@@ -6852,9 +6828,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.0000002475",
+"prompt":"0.0000002819",
 "completion":"0.0000044",
-"input_cache_read":"0.00000025"
+"input_cache_read":"0.00000028"
 }
 },
 "deepseek-v4-pro-0813":{
@@ -6862,9 +6838,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.0000002475",
+"prompt":"0.0000002819",
 "completion":"0.0000044",
-"input_cache_read":"0.00000025"
+"input_cache_read":"0.00000028"
 }
 },
 "deepseek/deepseek-v4-pro-20260813":{
@@ -6872,9 +6848,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.0000002475",
+"prompt":"0.0000002819",
 "completion":"0.0000044",
-"input_cache_read":"0.00000025"
+"input_cache_read":"0.00000028"
 }
 },
 "deepseek-v4-pro-20260813":{
@@ -6882,9 +6858,9 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0813",
 "pricing":{
-"prompt":"0.0000002475",
+"prompt":"0.0000002819",
 "completion":"0.0000044",
-"input_cache_read":"0.00000025"
+"input_cache_read":"0.00000028"
 }
 },
 "x-ai/grok-4.6":{
@@ -7002,23 +6978,23 @@
 }
 },
 "nvidia/nemotron-3.5-lightning":{
-"context_length":1048576,
-"max_completion_tokens":943718,
+"context_length":262144,
+"max_completion_tokens":32768,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000005",
+"prompt":"0.00000006",
 "completion":"0.00000016",
-"input_cache_read":"0.00000001"
+"input_cache_read":"0.00000003"
 }
 },
 "nemotron-3.5-lightning":{
-"context_length":1048576,
-"max_completion_tokens":943718,
+"context_length":262144,
+"max_completion_tokens":32768,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000005",
+"prompt":"0.00000006",
 "completion":"0.00000016",
-"input_cache_read":"0.00000001"
+"input_cache_read":"0.00000003"
 }
 },
 "nvidia/nemotron-3.5-lightning-20260807":{
@@ -7031,13 +7007,13 @@
 }
 },
 "nemotron-3.5-lightning-20260807":{
-"context_length":1048576,
-"max_completion_tokens":943718,
+"context_length":262144,
+"max_completion_tokens":32768,
 "name":"NVIDIA: Nemotron 3.5 Lightning",
 "pricing":{
-"prompt":"0.00000005",
+"prompt":"0.00000006",
 "completion":"0.00000016",
-"input_cache_read":"0.00000001"
+"input_cache_read":"0.00000003"
 }
 },
 "nvidia/nemotron-3.5-lightning:free":{
@@ -7063,10 +7039,10 @@
 "max_completion_tokens":65536,
 "name":"Sakana: Sakana Namazu",
 "pricing":{
-"prompt":"0.00000095",
-"completion":"0.000004",
+"prompt":"0.0000019",
+"completion":"0.000006",
 "web_search":"0.007",
-"input_cache_read":"0.00000015"
+"input_cache_read":"0.0000003"
 }
 },
 "sakana-namazu":{
@@ -7074,10 +7050,10 @@
 "max_completion_tokens":65536,
 "name":"Sakana: Sakana Namazu",
 "pricing":{
-"prompt":"0.00000095",
-"completion":"0.000004",
+"prompt":"0.0000019",
+"completion":"0.000006",
 "web_search":"0.007",
-"input_cache_read":"0.00000015"
+"input_cache_read":"0.0000003"
 }
 },
 "sakana/namazu-20260811":{
@@ -7085,10 +7061,10 @@
 "max_completion_tokens":65536,
 "name":"Sakana: Sakana Namazu",
 "pricing":{
-"prompt":"0.00000095",
-"completion":"0.000004",
+"prompt":"0.0000019",
+"completion":"0.000006",
 "web_search":"0.007",
-"input_cache_read":"0.00000015"
+"input_cache_read":"0.0000003"
 }
 },
 "namazu-20260811":{
@@ -7096,10 +7072,10 @@
 "max_completion_tokens":65536,
 "name":"Sakana: Sakana Namazu",
 "pricing":{
-"prompt":"0.00000095",
-"completion":"0.000004",
+"prompt":"0.0000019",
+"completion":"0.000006",
 "web_search":"0.007",
-"input_cache_read":"0.00000015"
+"input_cache_read":"0.0000003"
 }
 },
 "upstage/solar-pro4":{
@@ -7144,22 +7120,22 @@
 },
 "meta/muse-glimmer-30b":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Meta: Muse Glimmer 30B",
 "pricing":{
-"prompt":"0.00000025",
-"completion":"0.0000011",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000004"
 }
 },
 "muse-glimmer-30b":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Meta: Muse Glimmer 30B",
 "pricing":{
-"prompt":"0.00000025",
-"completion":"0.0000011",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000004"
 }
 },
 "meta/muse-glimmer-30b-20260810":{
@@ -7174,12 +7150,12 @@
 },
 "muse-glimmer-30b-20260810":{
 "context_length":131072,
-"max_completion_tokens":117964,
+"max_completion_tokens":16384,
 "name":"Meta: Muse Glimmer 30B",
 "pricing":{
-"prompt":"0.00000025",
-"completion":"0.0000011",
-"input_cache_read":"0.00000003"
+"prompt":"0.0000003",
+"completion":"0.0000012",
+"input_cache_read":"0.00000004"
 }
 },
 "meta/muse-glimmer-30b:batch":{
@@ -7271,9 +7247,9 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash 0731",
 "pricing":{
-"prompt":"0.00000013",
-"completion":"0.00000023",
-"input_cache_read":"0.000000125"
+"prompt":"0.0000000458",
+"completion":"0.00000027",
+"input_cache_read":"0.000000035"
 }
 },
 "deepseek-v4-flash-0731":{
@@ -7281,9 +7257,9 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash 0731",
 "pricing":{
-"prompt":"0.00000013",
-"completion":"0.00000023",
-"input_cache_read":"0.000000125"
+"prompt":"0.0000000458",
+"completion":"0.00000027",
+"input_cache_read":"0.000000035"
 }
 },
 "deepseek/deepseek-v4-flash-20260731":{
@@ -7301,9 +7277,9 @@
 "max_completion_tokens":943718,
 "name":"DeepSeek: DeepSeek V4 Flash 0731",
 "pricing":{
-"prompt":"0.00000013",
-"completion":"0.00000023",
-"input_cache_read":"0.000000125"
+"prompt":"0.0000000458",
+"completion":"0.00000027",
+"input_cache_read":"0.000000035"
 }
 },
 "deepseek/deepseek-v4-flash-0731:batch":{
@@ -8760,7 +8736,6 @@
 "pricing":{
 "prompt":"0.000002",
 "completion":"0.000006",
-"web_search":"0.01",
 "input_cache_read":"0.0000005",
 "input_cache_write":"0",
 "overrides":[
@@ -8781,7 +8756,6 @@
 "pricing":{
 "prompt":"0.000002",
 "completion":"0.000006",
-"web_search":"0.01",
 "input_cache_read":"0.0000005",
 "input_cache_write":"0",
 "overrides":[
@@ -10362,7 +10336,6 @@
 "pricing":{
 "prompt":"0.00000075",
 "completion":"0.0000045",
-"web_search":"0.01",
 "input_cache_read":"0.000000075"
 }
 },
@@ -10373,7 +10346,6 @@
 "pricing":{
 "prompt":"0.00000075",
 "completion":"0.0000045",
-"web_search":"0.01",
 "input_cache_read":"0.000000075"
 }
 },
@@ -10860,8 +10832,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.000000888188",
-"completion":"0.0000015082",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -10870,8 +10842,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.000000888188",
-"completion":"0.0000015082",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -10880,8 +10852,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.000000888188",
-"completion":"0.0000015082",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -10890,8 +10862,8 @@
 "max_completion_tokens":393216,
 "name":"DeepSeek: DeepSeek V4 Pro 0423",
 "pricing":{
-"prompt":"0.000000888188",
-"completion":"0.0000015082",
+"prompt":"0.00000089",
+"completion":"0.0000015069",
 "input_cache_read":"0.0000002"
 }
 },
@@ -13446,7 +13418,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13457,7 +13428,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13468,7 +13438,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13479,7 +13448,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13637,7 +13605,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13648,7 +13615,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13659,7 +13625,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13670,7 +13635,6 @@
 "pricing":{
 "prompt":"0.00000175",
 "completion":"0.000014",
-"web_search":"0.01",
 "input_cache_read":"0.000000175"
 }
 },
@@ -13903,7 +13867,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.000000125"
 }
 },
@@ -13914,7 +13877,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.000000125"
 }
 },
@@ -13925,7 +13887,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.000000125"
 }
 },
@@ -13936,7 +13897,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.000000125"
 }
 },
@@ -14337,7 +14297,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.00000013"
 }
 },
@@ -14348,7 +14307,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.00000013"
 }
 },
@@ -14359,7 +14317,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.00000013"
 }
 },
@@ -14370,7 +14327,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.00001",
-"web_search":"0.01",
 "input_cache_read":"0.00000013"
 }
 },
@@ -14381,7 +14337,6 @@
 "pricing":{
 "prompt":"0.00000025",
 "completion":"0.000002",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -14392,7 +14347,6 @@
 "pricing":{
 "prompt":"0.00000025",
 "completion":"0.000002",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -14403,7 +14357,6 @@
 "pricing":{
 "prompt":"0.00000025",
 "completion":"0.000002",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -14414,7 +14367,6 @@
 "pricing":{
 "prompt":"0.00000025",
 "completion":"0.000002",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -15730,26 +15682,6 @@
 "completion":"0.0000009"
 }
 },
-"tngtech/deepseek-r1t2-chimera":{
-"context_length":131072,
-"max_completion_tokens":32768,
-"name":"TNG: DeepSeek R1T2 Chimera",
-"pricing":{
-"prompt":"0.000001",
-"completion":"0.000002625",
-"input_cache_read":"0.00000002"
-}
-},
-"deepseek-r1t2-chimera":{
-"context_length":131072,
-"max_completion_tokens":32768,
-"name":"TNG: DeepSeek R1T2 Chimera",
-"pricing":{
-"prompt":"0.000001",
-"completion":"0.000002625",
-"input_cache_read":"0.00000002"
-}
-},
 "morph/morph-v3-large":{
 "context_length":262144,
 "max_completion_tokens":131072,
@@ -16353,7 +16285,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000004",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -16364,7 +16295,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000004",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -16375,7 +16305,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000004",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -16386,7 +16315,6 @@
 "pricing":{
 "prompt":"0.0000001",
 "completion":"0.0000004",
-"web_search":"0.01",
 "input_cache_read":"0.00000003"
 }
 },
@@ -17323,7 +17251,6 @@
 "pricing":{
 "prompt":"0.000000075",
 "completion":"0.0000003",
-"web_search":"0.01",
 "input_cache_read":"0.0000000375"
 }
 },
@@ -17364,7 +17291,6 @@
 "pricing":{
 "prompt":"0.000000075",
 "completion":"0.0000003",
-"web_search":"0.01",
 "input_cache_read":"0.0000000375"
 }
 },
@@ -17375,7 +17301,6 @@
 "pricing":{
 "prompt":"0.000000075",
 "completion":"0.0000003",
-"web_search":"0.01",
 "input_cache_read":"0.0000000375"
 }
 },
@@ -17404,7 +17329,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000625"
 }
 },
@@ -17443,7 +17367,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000625"
 }
 },
@@ -17454,7 +17377,6 @@
 "pricing":{
 "prompt":"0.00000125",
 "completion":"0.000005",
-"web_search":"0.01",
 "input_cache_read":"0.000000625"
 }
 },
